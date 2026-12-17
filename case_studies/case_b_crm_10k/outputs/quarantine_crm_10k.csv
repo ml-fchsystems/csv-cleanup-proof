@@ -1,521 +1,521 @@
 row_number,reason,raw_cells
-20,duplicate_key,DIEGO.CRUZ.19@EXAMPLE.COM; Elena Cruz; 2026-09-21; USD 65.00; Lead
-40,duplicate_key,HANA.MENDOZA.39@EXAMPLE.COM; Ada Garcia; 2026-05-13; USD 85.00; Lead
+19,duplicate_key,diego.cruz.19@example.com; Diego Cruz; 2026-08-20; PHP 3712.00; Won
+39,duplicate_key,hana.mendoza.39@example.com; Hana Mendoza; 2026-04-12; PHP 4872.00; Won
 60,duplicate_key,DIEGO.LIM.59@EXAMPLE.COM; Elena Lim; 2026-01-05; USD 105.00; Lead
-80,duplicate_key,HANA.REYES.79@EXAMPLE.COM; Ada Cruz; 2026-09-25; USD 125.00; Lead
+79,duplicate_key,hana.reyes.79@example.com; Hana Reyes; 2026-08-24; PHP 7192.00; Won
 100,invalid_currency:deal_value,DIEGO.MENDOZA.99@EXAMPLE.COM; Elena Mendoza; 17-May-26; PENDING; Lead
 120,duplicate_key,HANA.TORRES.119@EXAMPLE.COM; Ada Lim; 2026-01-09; USD 165.00; Lead
-140,duplicate_key,DIEGO.REYES.139@EXAMPLE.COM; Elena Reyes; 2026-09-01; USD 185.00; Lead
-160,duplicate_key,HANA.BAUTISTA.159@EXAMPLE.COM; Ada Mendoza; 2026-05-21; USD 205.00; Lead
+139,duplicate_key,diego.reyes.139@example.com; Diego Reyes; 2026-08-28; PHP 10672.00; Won
+159,duplicate_key,hana.bautista.159@example.com; Hana Bautista; 2026-04-20; PHP 11832.00; Won
 180,duplicate_key,DIEGO.TORRES.179@EXAMPLE.COM; Elena Torres; 2026-01-13; USD 225.00; Lead
 200,crm_sales_10k.csv:200:empty_row,; ; ; ; 
-220,duplicate_key,DIEGO.BAUTISTA.219@EXAMPLE.COM; Elena Bautista; 2026-05-25; USD 265.00; Lead
+219,duplicate_key,diego.bautista.219@example.com; Diego Bautista; 2026-04-24; PHP 15312.00; Won
 240,duplicate_key,HANA.GARCIA.239@EXAMPLE.COM; Ada Torres; 2026-01-17; USD 285.00; Lead
 250,crm_sales_10k.csv:250:column_count_mismatch,badrow250@example.com; Short Row
-260,duplicate_key,DIEGO.SANTOS.259@EXAMPLE.COM; Elena Santos; 2026-09-09; USD 305.00; Lead
-280,duplicate_key,HANA.CRUZ.279@EXAMPLE.COM; Ada Bautista; 2026-05-01; USD 325.00; Lead
+259,duplicate_key,diego.santos.259@example.com; Diego Santos; 2026-08-08; PHP 17632.00; Won
+279,duplicate_key,hana.cruz.279@example.com; Hana Cruz; 2026-04-28; PHP 18792.00; Won
 300,duplicate_key,DIEGO.GARCIA.299@EXAMPLE.COM; Elena Garcia; 2026-01-21; USD 345.00; Lead
-320,duplicate_key,HANA.LIM.319@EXAMPLE.COM; Ada Santos; 2026-09-13; USD 365.00; Lead
-340,duplicate_key,DIEGO.CRUZ.339@EXAMPLE.COM; Elena Cruz; 2026-05-05; USD 385.00; Lead
+319,duplicate_key,hana.lim.319@example.com; Hana Lim; 2026-08-12; PHP 21112.00; Won
+339,duplicate_key,diego.cruz.339@example.com; Diego Cruz; 2026-04-04; PHP 22272.00; Won
 360,duplicate_key,HANA.MENDOZA.359@EXAMPLE.COM; Ada Garcia; 2026-01-25; USD 405.00; Lead
-380,duplicate_key,DIEGO.LIM.379@EXAMPLE.COM; Elena Lim; 2026-09-17; USD 425.00; Lead
+379,duplicate_key,diego.lim.379@example.com; Diego Lim; 2026-08-16; PHP 24592.00; Won
 400,crm_sales_10k.csv:400:empty_row,; ; ; ; 
 420,duplicate_key,DIEGO.MENDOZA.419@EXAMPLE.COM; Elena Mendoza; 2026-01-01; USD 465.00; Lead
-440,duplicate_key,HANA.TORRES.439@EXAMPLE.COM; Ada Lim; 2026-09-21; USD 485.00; Lead
-460,duplicate_key,DIEGO.REYES.459@EXAMPLE.COM; Elena Reyes; 2026-05-13; USD 505.00; Lead
+439,duplicate_key,hana.torres.439@example.com; Hana Torres; 2026-08-20; PHP 28072.00; Won
+459,duplicate_key,diego.reyes.459@example.com; Diego Reyes; 2026-04-12; PHP 29232.00; Won
 480,duplicate_key,HANA.BAUTISTA.479@EXAMPLE.COM; Ada Mendoza; 2026-01-05; USD 525.00; Lead
 500,crm_sales_10k.csv:500:column_count_mismatch,badrow500@example.com; Short Row
-520,duplicate_key,HANA.SANTOS.519@EXAMPLE.COM; Ada Reyes; 2026-05-17; USD 565.00; Lead
+519,duplicate_key,hana.santos.519@example.com; Hana Santos; 2026-04-16; PHP 32712.00; Won
 540,duplicate_key,DIEGO.BAUTISTA.539@EXAMPLE.COM; Elena Bautista; 2026-01-09; USD 585.00; Lead
-560,duplicate_key,HANA.GARCIA.559@EXAMPLE.COM; Ada Torres; 2026-09-01; USD 605.00; Lead
-580,duplicate_key,DIEGO.SANTOS.579@EXAMPLE.COM; Elena Santos; 2026-05-21; USD 625.00; Lead
+559,duplicate_key,hana.garcia.559@example.com; Hana Garcia; 2026-08-28; PHP 35032.00; Won
+579,duplicate_key,diego.santos.579@example.com; Diego Santos; 2026-04-20; PHP 36192.00; Won
 600,crm_sales_10k.csv:600:empty_row,; ; ; ; 
-620,duplicate_key,DIEGO.GARCIA.619@EXAMPLE.COM; Elena Garcia; 2026-09-05; USD 665.00; Lead
-640,duplicate_key,HANA.LIM.639@EXAMPLE.COM; Ada Santos; 2026-05-25; USD 685.00; Lead
+619,duplicate_key,diego.garcia.619@example.com; Diego Garcia; 2026-08-04; PHP 38512.00; Won
+639,duplicate_key,hana.lim.639@example.com; Hana Lim; 2026-04-24; PHP 39672.00; Won
 660,duplicate_key,DIEGO.CRUZ.659@EXAMPLE.COM; Elena Cruz; 2026-01-17; USD 705.00; Lead
-680,duplicate_key,HANA.MENDOZA.679@EXAMPLE.COM; Ada Garcia; 2026-09-09; USD 725.00; Lead
-700,duplicate_key,DIEGO.LIM.699@EXAMPLE.COM; Elena Lim; 2026-05-01; USD 745.00; Lead
+679,duplicate_key,hana.mendoza.679@example.com; Hana Mendoza; 2026-08-08; PHP 41992.00; Won
+699,duplicate_key,diego.lim.699@example.com; Diego Lim; 2026-04-28; PHP 43152.00; Won
 720,duplicate_key,HANA.REYES.719@EXAMPLE.COM; Ada Cruz; 2026-01-21; USD 765.00; Lead
-740,duplicate_key,DIEGO.MENDOZA.739@EXAMPLE.COM; Elena Mendoza; 2026-09-13; USD 785.00; Lead
+739,duplicate_key,diego.mendoza.739@example.com; Diego Mendoza; 2026-08-12; PHP 45472.00; Won
 750,crm_sales_10k.csv:750:column_count_mismatch,badrow750@example.com; Short Row
-760,duplicate_key,HANA.TORRES.759@EXAMPLE.COM; Ada Lim; 2026-05-05; USD 805.00; Lead
+759,duplicate_key,hana.torres.759@example.com; Hana Torres; 2026-04-04; PHP 46632.00; Won
 780,duplicate_key,DIEGO.REYES.779@EXAMPLE.COM; Elena Reyes; 2026-01-25; USD 825.00; Lead
 800,crm_sales_10k.csv:800:empty_row,; ; ; ; 
-820,duplicate_key,DIEGO.TORRES.819@EXAMPLE.COM; Elena Torres; 2026-05-09; USD 865.00; Lead
+819,duplicate_key,diego.torres.819@example.com; Diego Torres; 2026-04-08; PHP 50112.00; Won
 840,duplicate_key,HANA.SANTOS.839@EXAMPLE.COM; Ada Reyes; 2026-01-01; USD 885.00; Lead
-860,duplicate_key,DIEGO.BAUTISTA.859@EXAMPLE.COM; Elena Bautista; 2026-09-21; USD 905.00; Lead
-880,duplicate_key,HANA.GARCIA.879@EXAMPLE.COM; Ada Torres; 2026-05-13; USD 925.00; Lead
+859,duplicate_key,diego.bautista.859@example.com; Diego Bautista; 2026-08-20; PHP 52432.00; Won
+879,duplicate_key,hana.garcia.879@example.com; Hana Garcia; 2026-04-12; PHP 53592.00; Won
 900,duplicate_key,DIEGO.SANTOS.899@EXAMPLE.COM; Elena Santos; 2026-01-05; USD 945.00; Lead
-920,duplicate_key,HANA.CRUZ.919@EXAMPLE.COM; Ada Bautista; 2026-09-25; USD 965.00; Lead
-940,duplicate_key,DIEGO.GARCIA.939@EXAMPLE.COM; Elena Garcia; 2026-05-17; USD 985.00; Lead
+919,duplicate_key,hana.cruz.919@example.com; Hana Cruz; 2026-08-24; PHP 55912.00; Won
+939,duplicate_key,diego.garcia.939@example.com; Diego Garcia; 2026-04-16; PHP 57072.00; Won
 960,duplicate_key,HANA.LIM.959@EXAMPLE.COM; Ada Santos; 2026-01-09; USD 50.00; Lead
-980,duplicate_key,DIEGO.CRUZ.979@EXAMPLE.COM; Elena Cruz; 2026-09-01; USD 70.00; Lead
+979,duplicate_key,diego.cruz.979@example.com; Diego Cruz; 2026-08-28; PHP 4002.00; Won
 1000,crm_sales_10k.csv:1000:empty_row,; ; ; ; 
 1020,duplicate_key,DIEGO.LIM.1019@EXAMPLE.COM; Elena Lim; 2026-01-13; USD 110.00; Lead
-1040,duplicate_key,HANA.REYES.1039@EXAMPLE.COM; Ada Cruz; 2026-09-05; USD 130.00; Lead
-1060,duplicate_key,DIEGO.MENDOZA.1059@EXAMPLE.COM; Elena Mendoza; 2026-05-25; USD 150.00; Lead
+1039,duplicate_key,hana.reyes.1039@example.com; Hana Reyes; 2026-08-04; PHP 7482.00; Won
+1059,duplicate_key,diego.mendoza.1059@example.com; Diego Mendoza; 2026-04-24; PHP 8642.00; Won
 1080,duplicate_key,HANA.TORRES.1079@EXAMPLE.COM; Ada Lim; 2026-01-17; USD 170.00; Lead
 1100,invalid_currency:deal_value,DIEGO.REYES.1099@EXAMPLE.COM; Elena Reyes; 2026-09-09; PENDING; Lead
-1120,duplicate_key,HANA.BAUTISTA.1119@EXAMPLE.COM; Ada Mendoza; 2026-05-01; USD 210.00; Lead
+1119,duplicate_key,hana.bautista.1119@example.com; Hana Bautista; 2026-04-28; PHP 12122.00; Won
 1140,duplicate_key,DIEGO.TORRES.1139@EXAMPLE.COM; Elena Torres; 2026-01-21; USD 230.00; Lead
-1160,duplicate_key,HANA.SANTOS.1159@EXAMPLE.COM; Ada Reyes; 2026-09-13; USD 250.00; Lead
-1180,duplicate_key,DIEGO.BAUTISTA.1179@EXAMPLE.COM; Elena Bautista; 2026-05-05; USD 270.00; Lead
+1159,duplicate_key,hana.santos.1159@example.com; Hana Santos; 2026-08-12; PHP 14442.00; Won
+1179,duplicate_key,diego.bautista.1179@example.com; Diego Bautista; 2026-04-04; PHP 15602.00; Won
 1200,crm_sales_10k.csv:1200:empty_row,; ; ; ; 
-1220,duplicate_key,DIEGO.SANTOS.1219@EXAMPLE.COM; Elena Santos; 2026-09-17; USD 310.00; Lead
-1240,duplicate_key,HANA.CRUZ.1239@EXAMPLE.COM; Ada Bautista; 2026-05-09; USD 330.00; Lead
+1219,duplicate_key,diego.santos.1219@example.com; Diego Santos; 2026-08-16; PHP 17922.00; Won
+1239,duplicate_key,hana.cruz.1239@example.com; Hana Cruz; 2026-04-08; PHP 19082.00; Won
 1250,crm_sales_10k.csv:1250:column_count_mismatch,badrow1250@example.com; Short Row
 1260,duplicate_key,DIEGO.GARCIA.1259@EXAMPLE.COM; Elena Garcia; 2026-01-01; USD 350.00; Lead
-1280,duplicate_key,HANA.LIM.1279@EXAMPLE.COM; Ada Santos; 2026-09-21; USD 370.00; Lead
-1300,duplicate_key,DIEGO.CRUZ.1299@EXAMPLE.COM; Elena Cruz; 2026-05-13; USD 390.00; Lead
+1279,duplicate_key,hana.lim.1279@example.com; Hana Lim; 2026-08-20; PHP 21402.00; Won
+1299,duplicate_key,diego.cruz.1299@example.com; Diego Cruz; 2026-04-12; PHP 22562.00; Won
 1320,duplicate_key,HANA.MENDOZA.1319@EXAMPLE.COM; Ada Garcia; 2026-01-05; USD 410.00; Lead
-1340,duplicate_key,DIEGO.LIM.1339@EXAMPLE.COM; Elena Lim; 2026-09-25; USD 430.00; Lead
-1360,duplicate_key,HANA.REYES.1359@EXAMPLE.COM; Ada Cruz; 2026-05-17; USD 450.00; Lead
+1339,duplicate_key,diego.lim.1339@example.com; Diego Lim; 2026-08-24; PHP 24882.00; Won
+1359,duplicate_key,hana.reyes.1359@example.com; Hana Reyes; 2026-04-16; PHP 26042.00; Won
 1380,duplicate_key,DIEGO.MENDOZA.1379@EXAMPLE.COM; Elena Mendoza; 2026-01-09; USD 470.00; Lead
 1400,crm_sales_10k.csv:1400:empty_row,; ; ; ; 
-1420,duplicate_key,DIEGO.REYES.1419@EXAMPLE.COM; Elena Reyes; 2026-05-21; USD 510.00; Lead
+1419,duplicate_key,diego.reyes.1419@example.com; Diego Reyes; 2026-04-20; PHP 29522.00; Won
 1440,duplicate_key,HANA.BAUTISTA.1439@EXAMPLE.COM; Ada Mendoza; 2026-01-13; USD 530.00; Lead
-1460,duplicate_key,DIEGO.TORRES.1459@EXAMPLE.COM; Elena Torres; 2026-09-05; USD 550.00; Lead
-1480,duplicate_key,HANA.SANTOS.1479@EXAMPLE.COM; Ada Reyes; 2026-05-25; USD 570.00; Lead
+1459,duplicate_key,diego.torres.1459@example.com; Diego Torres; 2026-08-04; PHP 31842.00; Won
+1479,duplicate_key,hana.santos.1479@example.com; Hana Santos; 2026-04-24; PHP 33002.00; Won
 1500,crm_sales_10k.csv:1500:column_count_mismatch,badrow1500@example.com; Short Row
-1520,duplicate_key,HANA.GARCIA.1519@EXAMPLE.COM; Ada Torres; 2026-09-09; USD 610.00; Lead
-1540,duplicate_key,DIEGO.SANTOS.1539@EXAMPLE.COM; Elena Santos; 2026-05-01; USD 630.00; Lead
+1519,duplicate_key,hana.garcia.1519@example.com; Hana Garcia; 2026-08-08; PHP 35322.00; Won
+1539,duplicate_key,diego.santos.1539@example.com; Diego Santos; 2026-04-28; PHP 36482.00; Won
 1560,duplicate_key,HANA.CRUZ.1559@EXAMPLE.COM; Ada Bautista; 2026-01-21; USD 650.00; Lead
-1580,duplicate_key,DIEGO.GARCIA.1579@EXAMPLE.COM; Elena Garcia; 2026-09-13; USD 670.00; Lead
+1579,duplicate_key,diego.garcia.1579@example.com; Diego Garcia; 2026-08-12; PHP 38802.00; Won
 1600,crm_sales_10k.csv:1600:empty_row,; ; ; ; 
 1620,duplicate_key,DIEGO.CRUZ.1619@EXAMPLE.COM; Elena Cruz; 2026-01-25; USD 710.00; Lead
-1640,duplicate_key,HANA.MENDOZA.1639@EXAMPLE.COM; Ada Garcia; 2026-09-17; USD 730.00; Lead
-1660,duplicate_key,DIEGO.LIM.1659@EXAMPLE.COM; Elena Lim; 2026-05-09; USD 750.00; Lead
+1639,duplicate_key,hana.mendoza.1639@example.com; Hana Mendoza; 2026-08-16; PHP 42282.00; Won
+1659,duplicate_key,diego.lim.1659@example.com; Diego Lim; 2026-04-08; PHP 43442.00; Won
 1680,duplicate_key,HANA.REYES.1679@EXAMPLE.COM; Ada Cruz; 2026-01-01; USD 770.00; Lead
-1700,duplicate_key,DIEGO.MENDOZA.1699@EXAMPLE.COM; Elena Mendoza; 2026-09-21; USD 790.00; Lead
-1720,duplicate_key,HANA.TORRES.1719@EXAMPLE.COM; Ada Lim; 2026-05-13; USD 810.00; Lead
+1699,duplicate_key,diego.mendoza.1699@example.com; Diego Mendoza; 2026-08-20; PHP 45762.00; Won
+1719,duplicate_key,hana.torres.1719@example.com; Hana Torres; 2026-04-12; PHP 46922.00; Won
 1740,duplicate_key,DIEGO.REYES.1739@EXAMPLE.COM; Elena Reyes; 2026-01-05; USD 830.00; Lead
 1750,crm_sales_10k.csv:1750:column_count_mismatch,badrow1750@example.com; Short Row
-1760,duplicate_key,HANA.BAUTISTA.1759@EXAMPLE.COM; Ada Mendoza; 2026-09-25; USD 850.00; Lead
-1780,duplicate_key,DIEGO.TORRES.1779@EXAMPLE.COM; Elena Torres; 2026-05-17; USD 870.00; Lead
+1759,duplicate_key,hana.bautista.1759@example.com; Hana Bautista; 2026-08-24; PHP 49242.00; Won
+1779,duplicate_key,diego.torres.1779@example.com; Diego Torres; 2026-04-16; PHP 50402.00; Won
 1800,crm_sales_10k.csv:1800:empty_row,; ; ; ; 
-1820,duplicate_key,DIEGO.BAUTISTA.1819@EXAMPLE.COM; Elena Bautista; 2026-09-01; USD 910.00; Lead
-1840,duplicate_key,HANA.GARCIA.1839@EXAMPLE.COM; Ada Torres; 2026-05-21; USD 930.00; Lead
+1819,duplicate_key,diego.bautista.1819@example.com; Diego Bautista; 2026-08-28; PHP 52722.00; Won
+1839,duplicate_key,hana.garcia.1839@example.com; Hana Garcia; 2026-04-20; PHP 53882.00; Won
 1860,duplicate_key,DIEGO.SANTOS.1859@EXAMPLE.COM; Elena Santos; 2026-01-13; USD 950.00; Lead
-1880,duplicate_key,HANA.CRUZ.1879@EXAMPLE.COM; Ada Bautista; 2026-09-05; USD 970.00; Lead
-1900,duplicate_key,DIEGO.GARCIA.1899@EXAMPLE.COM; Elena Garcia; 2026-05-25; USD 990.00; Lead
+1879,duplicate_key,hana.cruz.1879@example.com; Hana Cruz; 2026-08-04; PHP 56202.00; Won
+1899,duplicate_key,diego.garcia.1899@example.com; Diego Garcia; 2026-04-24; PHP 57362.00; Won
 1920,duplicate_key,HANA.LIM.1919@EXAMPLE.COM; Ada Santos; 2026-01-17; USD 55.00; Lead
-1940,duplicate_key,DIEGO.CRUZ.1939@EXAMPLE.COM; Elena Cruz; 2026-09-09; USD 75.00; Lead
-1960,duplicate_key,HANA.MENDOZA.1959@EXAMPLE.COM; Ada Garcia; 2026-05-01; USD 95.00; Lead
+1939,duplicate_key,diego.cruz.1939@example.com; Diego Cruz; 2026-08-08; PHP 4292.00; Won
+1959,duplicate_key,hana.mendoza.1959@example.com; Hana Mendoza; 2026-04-28; PHP 5452.00; Won
 1980,duplicate_key,DIEGO.LIM.1979@EXAMPLE.COM; Elena Lim; 2026-01-21; USD 115.00; Lead
 2000,crm_sales_10k.csv:2000:empty_row,; ; ; ; 
-2020,duplicate_key,DIEGO.MENDOZA.2019@EXAMPLE.COM; Elena Mendoza; 2026-05-05; USD 155.00; Lead
+2019,duplicate_key,diego.mendoza.2019@example.com; Diego Mendoza; 2026-04-04; PHP 8932.00; Won
 2040,duplicate_key,HANA.TORRES.2039@EXAMPLE.COM; Ada Lim; 2026-01-25; USD 175.00; Lead
-2060,duplicate_key,DIEGO.REYES.2059@EXAMPLE.COM; Elena Reyes; 2026-09-17; USD 195.00; Lead
-2080,duplicate_key,HANA.BAUTISTA.2079@EXAMPLE.COM; Ada Mendoza; 2026-05-09; USD 215.00; Lead
+2059,duplicate_key,diego.reyes.2059@example.com; Diego Reyes; 2026-08-16; PHP 11252.00; Won
+2079,duplicate_key,hana.bautista.2079@example.com; Hana Bautista; 2026-04-08; PHP 12412.00; Won
 2100,invalid_currency:deal_value,DIEGO.TORRES.2099@EXAMPLE.COM; Elena Torres; 01/01/2026; PENDING; Lead
-2120,duplicate_key,HANA.SANTOS.2119@EXAMPLE.COM; Ada Reyes; 2026-09-21; USD 255.00; Lead
-2140,duplicate_key,DIEGO.BAUTISTA.2139@EXAMPLE.COM; Elena Bautista; 2026-05-13; USD 275.00; Lead
+2119,duplicate_key,hana.santos.2119@example.com; Hana Santos; 2026-08-20; PHP 14732.00; Won
+2139,duplicate_key,diego.bautista.2139@example.com; Diego Bautista; 2026-04-12; PHP 15892.00; Won
 2160,duplicate_key,HANA.GARCIA.2159@EXAMPLE.COM; Ada Torres; 2026-01-05; USD 295.00; Lead
-2180,duplicate_key,DIEGO.SANTOS.2179@EXAMPLE.COM; Elena Santos; 2026-09-25; USD 315.00; Lead
+2179,duplicate_key,diego.santos.2179@example.com; Diego Santos; 2026-08-24; PHP 18212.00; Won
 2200,crm_sales_10k.csv:2200:empty_row,; ; ; ; 
 2220,duplicate_key,DIEGO.GARCIA.2219@EXAMPLE.COM; Elena Garcia; 2026-01-09; USD 355.00; Lead
-2240,duplicate_key,HANA.LIM.2239@EXAMPLE.COM; Ada Santos; 2026-09-01; USD 375.00; Lead
+2239,duplicate_key,hana.lim.2239@example.com; Hana Lim; 2026-08-28; PHP 21692.00; Won
 2250,crm_sales_10k.csv:2250:column_count_mismatch,badrow2250@example.com; Short Row
-2260,duplicate_key,DIEGO.CRUZ.2259@EXAMPLE.COM; Elena Cruz; 2026-05-21; USD 395.00; Lead
+2259,duplicate_key,diego.cruz.2259@example.com; Diego Cruz; 2026-04-20; PHP 22852.00; Won
 2280,duplicate_key,HANA.MENDOZA.2279@EXAMPLE.COM; Ada Garcia; 2026-01-13; USD 415.00; Lead
-2300,duplicate_key,DIEGO.LIM.2299@EXAMPLE.COM; Elena Lim; 2026-09-05; USD 435.00; Lead
-2320,duplicate_key,HANA.REYES.2319@EXAMPLE.COM; Ada Cruz; 2026-05-25; USD 455.00; Lead
+2299,duplicate_key,diego.lim.2299@example.com; Diego Lim; 2026-08-04; PHP 25172.00; Won
+2319,duplicate_key,hana.reyes.2319@example.com; Hana Reyes; 2026-04-24; PHP 26332.00; Won
 2340,duplicate_key,DIEGO.MENDOZA.2339@EXAMPLE.COM; Elena Mendoza; 2026-01-17; USD 475.00; Lead
-2360,duplicate_key,HANA.TORRES.2359@EXAMPLE.COM; Ada Lim; 2026-09-09; USD 495.00; Lead
-2380,duplicate_key,DIEGO.REYES.2379@EXAMPLE.COM; Elena Reyes; 2026-05-01; USD 515.00; Lead
+2359,duplicate_key,hana.torres.2359@example.com; Hana Torres; 2026-08-08; PHP 28652.00; Won
+2379,duplicate_key,diego.reyes.2379@example.com; Diego Reyes; 2026-04-28; PHP 29812.00; Won
 2400,crm_sales_10k.csv:2400:empty_row,; ; ; ; 
-2420,duplicate_key,DIEGO.TORRES.2419@EXAMPLE.COM; Elena Torres; 2026-09-13; USD 555.00; Lead
-2440,duplicate_key,HANA.SANTOS.2439@EXAMPLE.COM; Ada Reyes; 2026-05-05; USD 575.00; Lead
+2419,duplicate_key,diego.torres.2419@example.com; Diego Torres; 2026-08-12; PHP 32132.00; Won
+2439,duplicate_key,hana.santos.2439@example.com; Hana Santos; 2026-04-04; PHP 33292.00; Won
 2460,duplicate_key,DIEGO.BAUTISTA.2459@EXAMPLE.COM; Elena Bautista; 2026-01-25; USD 595.00; Lead
-2480,duplicate_key,HANA.GARCIA.2479@EXAMPLE.COM; Ada Torres; 2026-09-17; USD 615.00; Lead
+2479,duplicate_key,hana.garcia.2479@example.com; Hana Garcia; 2026-08-16; PHP 35612.00; Won
 2500,crm_sales_10k.csv:2500:column_count_mismatch,badrow2500@example.com; Short Row
 2520,duplicate_key,HANA.CRUZ.2519@EXAMPLE.COM; Ada Bautista; 2026-01-01; USD 655.00; Lead
-2540,duplicate_key,DIEGO.GARCIA.2539@EXAMPLE.COM; Elena Garcia; 2026-09-21; USD 675.00; Lead
-2560,duplicate_key,HANA.LIM.2559@EXAMPLE.COM; Ada Santos; 2026-05-13; USD 695.00; Lead
+2539,duplicate_key,diego.garcia.2539@example.com; Diego Garcia; 2026-08-20; PHP 39092.00; Won
+2559,duplicate_key,hana.lim.2559@example.com; Hana Lim; 2026-04-12; PHP 40252.00; Won
 2580,duplicate_key,DIEGO.CRUZ.2579@EXAMPLE.COM; Elena Cruz; 2026-01-05; USD 715.00; Lead
 2600,crm_sales_10k.csv:2600:empty_row,; ; ; ; 
-2620,duplicate_key,DIEGO.LIM.2619@EXAMPLE.COM; Elena Lim; 2026-05-17; USD 755.00; Lead
+2619,duplicate_key,diego.lim.2619@example.com; Diego Lim; 2026-04-16; PHP 43732.00; Won
 2640,duplicate_key,HANA.REYES.2639@EXAMPLE.COM; Ada Cruz; 2026-01-09; USD 775.00; Lead
-2660,duplicate_key,DIEGO.MENDOZA.2659@EXAMPLE.COM; Elena Mendoza; 2026-09-01; USD 795.00; Lead
-2680,duplicate_key,HANA.TORRES.2679@EXAMPLE.COM; Ada Lim; 2026-05-21; USD 815.00; Lead
+2659,duplicate_key,diego.mendoza.2659@example.com; Diego Mendoza; 2026-08-28; PHP 46052.00; Won
+2679,duplicate_key,hana.torres.2679@example.com; Hana Torres; 2026-04-20; PHP 47212.00; Won
 2700,duplicate_key,DIEGO.REYES.2699@EXAMPLE.COM; Elena Reyes; 2026-01-13; USD 835.00; Lead
-2720,duplicate_key,HANA.BAUTISTA.2719@EXAMPLE.COM; Ada Mendoza; 2026-09-05; USD 855.00; Lead
-2740,duplicate_key,DIEGO.TORRES.2739@EXAMPLE.COM; Elena Torres; 2026-05-25; USD 875.00; Lead
+2719,duplicate_key,hana.bautista.2719@example.com; Hana Bautista; 2026-08-04; PHP 49532.00; Won
+2739,duplicate_key,diego.torres.2739@example.com; Diego Torres; 2026-04-24; PHP 50692.00; Won
 2750,crm_sales_10k.csv:2750:column_count_mismatch,badrow2750@example.com; Short Row
 2760,duplicate_key,HANA.SANTOS.2759@EXAMPLE.COM; Ada Reyes; 2026-01-17; USD 895.00; Lead
-2780,duplicate_key,DIEGO.BAUTISTA.2779@EXAMPLE.COM; Elena Bautista; 2026-09-09; USD 915.00; Lead
+2779,duplicate_key,diego.bautista.2779@example.com; Diego Bautista; 2026-08-08; PHP 53012.00; Won
 2800,crm_sales_10k.csv:2800:empty_row,; ; ; ; 
 2820,duplicate_key,DIEGO.SANTOS.2819@EXAMPLE.COM; Elena Santos; 2026-01-21; USD 955.00; Lead
-2840,duplicate_key,HANA.CRUZ.2839@EXAMPLE.COM; Ada Bautista; 2026-09-13; USD 975.00; Lead
-2860,duplicate_key,DIEGO.GARCIA.2859@EXAMPLE.COM; Elena Garcia; 2026-05-05; USD 995.00; Lead
+2839,duplicate_key,hana.cruz.2839@example.com; Hana Cruz; 2026-08-12; PHP 56492.00; Won
+2859,duplicate_key,diego.garcia.2859@example.com; Diego Garcia; 2026-04-04; PHP 57652.00; Won
 2880,duplicate_key,HANA.LIM.2879@EXAMPLE.COM; Ada Santos; 2026-01-25; USD 60.00; Lead
-2900,duplicate_key,DIEGO.CRUZ.2899@EXAMPLE.COM; Elena Cruz; 2026-09-17; USD 80.00; Lead
-2920,duplicate_key,HANA.MENDOZA.2919@EXAMPLE.COM; Ada Garcia; 2026-05-09; USD 100.00; Lead
+2899,duplicate_key,diego.cruz.2899@example.com; Diego Cruz; 2026-08-16; PHP 4582.00; Won
+2919,duplicate_key,hana.mendoza.2919@example.com; Hana Mendoza; 2026-04-08; PHP 5742.00; Won
 2940,duplicate_key,DIEGO.LIM.2939@EXAMPLE.COM; Elena Lim; 2026-01-01; USD 120.00; Lead
-2960,duplicate_key,HANA.REYES.2959@EXAMPLE.COM; Ada Cruz; 2026-09-21; USD 140.00; Lead
-2980,duplicate_key,DIEGO.MENDOZA.2979@EXAMPLE.COM; Elena Mendoza; 2026-05-13; USD 160.00; Lead
+2959,duplicate_key,hana.reyes.2959@example.com; Hana Reyes; 2026-08-20; PHP 8062.00; Won
+2979,duplicate_key,diego.mendoza.2979@example.com; Diego Mendoza; 2026-04-12; PHP 9222.00; Won
 3000,crm_sales_10k.csv:3000:empty_row,; ; ; ; 
-3020,duplicate_key,DIEGO.REYES.3019@EXAMPLE.COM; Elena Reyes; 2026-09-25; USD 200.00; Lead
-3040,duplicate_key,HANA.BAUTISTA.3039@EXAMPLE.COM; Ada Mendoza; 2026-05-17; USD 220.00; Lead
+3019,duplicate_key,diego.reyes.3019@example.com; Diego Reyes; 2026-08-24; PHP 11542.00; Won
+3039,duplicate_key,hana.bautista.3039@example.com; Hana Bautista; 2026-04-16; PHP 12702.00; Won
 3060,duplicate_key,DIEGO.TORRES.3059@EXAMPLE.COM; Elena Torres; 2026-01-09; USD 240.00; Lead
-3080,duplicate_key,HANA.SANTOS.3079@EXAMPLE.COM; Ada Reyes; 2026-09-01; USD 260.00; Lead
+3079,duplicate_key,hana.santos.3079@example.com; Hana Santos; 2026-08-28; PHP 15022.00; Won
 3100,invalid_currency:deal_value,DIEGO.BAUTISTA.3099@EXAMPLE.COM; Elena Bautista; 21-May-26; PENDING; Lead
 3120,duplicate_key,HANA.GARCIA.3119@EXAMPLE.COM; Ada Torres; 2026-01-13; USD 300.00; Lead
-3140,duplicate_key,DIEGO.SANTOS.3139@EXAMPLE.COM; Elena Santos; 2026-09-05; USD 320.00; Lead
-3160,duplicate_key,HANA.CRUZ.3159@EXAMPLE.COM; Ada Bautista; 2026-05-25; USD 340.00; Lead
+3139,duplicate_key,diego.santos.3139@example.com; Diego Santos; 2026-08-04; PHP 18502.00; Won
+3159,duplicate_key,hana.cruz.3159@example.com; Hana Cruz; 2026-04-24; PHP 19662.00; Won
 3180,duplicate_key,DIEGO.GARCIA.3179@EXAMPLE.COM; Elena Garcia; 2026-01-17; USD 360.00; Lead
 3200,crm_sales_10k.csv:3200:empty_row,; ; ; ; 
-3220,duplicate_key,DIEGO.CRUZ.3219@EXAMPLE.COM; Elena Cruz; 2026-05-01; USD 400.00; Lead
+3219,duplicate_key,diego.cruz.3219@example.com; Diego Cruz; 2026-04-28; PHP 23142.00; Won
 3240,duplicate_key,HANA.MENDOZA.3239@EXAMPLE.COM; Ada Garcia; 2026-01-21; USD 420.00; Lead
 3250,crm_sales_10k.csv:3250:column_count_mismatch,badrow3250@example.com; Short Row
-3260,duplicate_key,DIEGO.LIM.3259@EXAMPLE.COM; Elena Lim; 2026-09-13; USD 440.00; Lead
-3280,duplicate_key,HANA.REYES.3279@EXAMPLE.COM; Ada Cruz; 2026-05-05; USD 460.00; Lead
+3259,duplicate_key,diego.lim.3259@example.com; Diego Lim; 2026-08-12; PHP 25462.00; Won
+3279,duplicate_key,hana.reyes.3279@example.com; Hana Reyes; 2026-04-04; PHP 26622.00; Won
 3300,duplicate_key,DIEGO.MENDOZA.3299@EXAMPLE.COM; Elena Mendoza; 2026-01-25; USD 480.00; Lead
-3320,duplicate_key,HANA.TORRES.3319@EXAMPLE.COM; Ada Lim; 2026-09-17; USD 500.00; Lead
-3340,duplicate_key,DIEGO.REYES.3339@EXAMPLE.COM; Elena Reyes; 2026-05-09; USD 520.00; Lead
+3319,duplicate_key,hana.torres.3319@example.com; Hana Torres; 2026-08-16; PHP 28942.00; Won
+3339,duplicate_key,diego.reyes.3339@example.com; Diego Reyes; 2026-04-08; PHP 30102.00; Won
 3360,duplicate_key,HANA.BAUTISTA.3359@EXAMPLE.COM; Ada Mendoza; 2026-01-01; USD 540.00; Lead
-3380,duplicate_key,DIEGO.TORRES.3379@EXAMPLE.COM; Elena Torres; 2026-09-21; USD 560.00; Lead
+3379,duplicate_key,diego.torres.3379@example.com; Diego Torres; 2026-08-20; PHP 32422.00; Won
 3400,crm_sales_10k.csv:3400:empty_row,; ; ; ; 
 3420,duplicate_key,DIEGO.BAUTISTA.3419@EXAMPLE.COM; Elena Bautista; 2026-01-05; USD 600.00; Lead
-3440,duplicate_key,HANA.GARCIA.3439@EXAMPLE.COM; Ada Torres; 2026-09-25; USD 620.00; Lead
-3460,duplicate_key,DIEGO.SANTOS.3459@EXAMPLE.COM; Elena Santos; 2026-05-17; USD 640.00; Lead
+3439,duplicate_key,hana.garcia.3439@example.com; Hana Garcia; 2026-08-24; PHP 35902.00; Won
+3459,duplicate_key,diego.santos.3459@example.com; Diego Santos; 2026-04-16; PHP 37062.00; Won
 3480,duplicate_key,HANA.CRUZ.3479@EXAMPLE.COM; Ada Bautista; 2026-01-09; USD 660.00; Lead
 3500,crm_sales_10k.csv:3500:column_count_mismatch,badrow3500@example.com; Short Row
-3520,duplicate_key,HANA.LIM.3519@EXAMPLE.COM; Ada Santos; 2026-05-21; USD 700.00; Lead
+3519,duplicate_key,hana.lim.3519@example.com; Hana Lim; 2026-04-20; PHP 40542.00; Won
 3540,duplicate_key,DIEGO.CRUZ.3539@EXAMPLE.COM; Elena Cruz; 2026-01-13; USD 720.00; Lead
-3560,duplicate_key,HANA.MENDOZA.3559@EXAMPLE.COM; Ada Garcia; 2026-09-05; USD 740.00; Lead
-3580,duplicate_key,DIEGO.LIM.3579@EXAMPLE.COM; Elena Lim; 2026-05-25; USD 760.00; Lead
+3559,duplicate_key,hana.mendoza.3559@example.com; Hana Mendoza; 2026-08-04; PHP 42862.00; Won
+3579,duplicate_key,diego.lim.3579@example.com; Diego Lim; 2026-04-24; PHP 44022.00; Won
 3600,crm_sales_10k.csv:3600:empty_row,; ; ; ; 
-3620,duplicate_key,DIEGO.MENDOZA.3619@EXAMPLE.COM; Elena Mendoza; 2026-09-09; USD 800.00; Lead
-3640,duplicate_key,HANA.TORRES.3639@EXAMPLE.COM; Ada Lim; 2026-05-01; USD 820.00; Lead
+3619,duplicate_key,diego.mendoza.3619@example.com; Diego Mendoza; 2026-08-08; PHP 46342.00; Won
+3639,duplicate_key,hana.torres.3639@example.com; Hana Torres; 2026-04-28; PHP 47502.00; Won
 3660,duplicate_key,DIEGO.REYES.3659@EXAMPLE.COM; Elena Reyes; 2026-01-21; USD 840.00; Lead
-3680,duplicate_key,HANA.BAUTISTA.3679@EXAMPLE.COM; Ada Mendoza; 2026-09-13; USD 860.00; Lead
-3700,duplicate_key,DIEGO.TORRES.3699@EXAMPLE.COM; Elena Torres; 2026-05-05; USD 880.00; Lead
+3679,duplicate_key,hana.bautista.3679@example.com; Hana Bautista; 2026-08-12; PHP 49822.00; Won
+3699,duplicate_key,diego.torres.3699@example.com; Diego Torres; 2026-04-04; PHP 50982.00; Won
 3720,duplicate_key,HANA.SANTOS.3719@EXAMPLE.COM; Ada Reyes; 2026-01-25; USD 900.00; Lead
-3740,duplicate_key,DIEGO.BAUTISTA.3739@EXAMPLE.COM; Elena Bautista; 2026-09-17; USD 920.00; Lead
+3739,duplicate_key,diego.bautista.3739@example.com; Diego Bautista; 2026-08-16; PHP 53302.00; Won
 3750,crm_sales_10k.csv:3750:column_count_mismatch,badrow3750@example.com; Short Row
-3760,duplicate_key,HANA.GARCIA.3759@EXAMPLE.COM; Ada Torres; 2026-05-09; USD 940.00; Lead
+3759,duplicate_key,hana.garcia.3759@example.com; Hana Garcia; 2026-04-08; PHP 54462.00; Won
 3780,duplicate_key,DIEGO.SANTOS.3779@EXAMPLE.COM; Elena Santos; 2026-01-01; USD 960.00; Lead
 3800,crm_sales_10k.csv:3800:empty_row,; ; ; ; 
-3820,duplicate_key,DIEGO.GARCIA.3819@EXAMPLE.COM; Elena Garcia; 2026-05-13; USD 45.00; Lead
+3819,duplicate_key,diego.garcia.3819@example.com; Diego Garcia; 2026-04-12; PHP 57942.00; Won
 3840,duplicate_key,HANA.LIM.3839@EXAMPLE.COM; Ada Santos; 2026-01-05; USD 65.00; Lead
-3860,duplicate_key,DIEGO.CRUZ.3859@EXAMPLE.COM; Elena Cruz; 2026-09-25; USD 85.00; Lead
-3880,duplicate_key,HANA.MENDOZA.3879@EXAMPLE.COM; Ada Garcia; 2026-05-17; USD 105.00; Lead
+3859,duplicate_key,diego.cruz.3859@example.com; Diego Cruz; 2026-08-24; PHP 4872.00; Won
+3879,duplicate_key,hana.mendoza.3879@example.com; Hana Mendoza; 2026-04-16; PHP 6032.00; Won
 3900,duplicate_key,DIEGO.LIM.3899@EXAMPLE.COM; Elena Lim; 2026-01-09; USD 125.00; Lead
-3920,duplicate_key,HANA.REYES.3919@EXAMPLE.COM; Ada Cruz; 2026-09-01; USD 145.00; Lead
-3940,duplicate_key,DIEGO.MENDOZA.3939@EXAMPLE.COM; Elena Mendoza; 2026-05-21; USD 165.00; Lead
+3919,duplicate_key,hana.reyes.3919@example.com; Hana Reyes; 2026-08-28; PHP 8352.00; Won
+3939,duplicate_key,diego.mendoza.3939@example.com; Diego Mendoza; 2026-04-20; PHP 9512.00; Won
 3960,duplicate_key,HANA.TORRES.3959@EXAMPLE.COM; Ada Lim; 2026-01-13; USD 185.00; Lead
-3980,duplicate_key,DIEGO.REYES.3979@EXAMPLE.COM; Elena Reyes; 2026-09-05; USD 205.00; Lead
+3979,duplicate_key,diego.reyes.3979@example.com; Diego Reyes; 2026-08-04; PHP 11832.00; Won
 4000,crm_sales_10k.csv:4000:empty_row,; ; ; ; 
 4020,duplicate_key,DIEGO.TORRES.4019@EXAMPLE.COM; Elena Torres; 2026-01-17; USD 245.00; Lead
-4040,duplicate_key,HANA.SANTOS.4039@EXAMPLE.COM; Ada Reyes; 2026-09-09; USD 265.00; Lead
-4060,duplicate_key,DIEGO.BAUTISTA.4059@EXAMPLE.COM; Elena Bautista; 2026-05-01; USD 285.00; Lead
+4039,duplicate_key,hana.santos.4039@example.com; Hana Santos; 2026-08-08; PHP 15312.00; Won
+4059,duplicate_key,diego.bautista.4059@example.com; Diego Bautista; 2026-04-28; PHP 16472.00; Won
 4080,duplicate_key,HANA.GARCIA.4079@EXAMPLE.COM; Ada Torres; 2026-01-21; USD 305.00; Lead
 4100,invalid_currency:deal_value,DIEGO.SANTOS.4099@EXAMPLE.COM; Elena Santos; 2026-09-13; PENDING; Lead
-4120,duplicate_key,HANA.CRUZ.4119@EXAMPLE.COM; Ada Bautista; 2026-05-05; USD 345.00; Lead
+4119,duplicate_key,hana.cruz.4119@example.com; Hana Cruz; 2026-04-04; PHP 19952.00; Won
 4140,duplicate_key,DIEGO.GARCIA.4139@EXAMPLE.COM; Elena Garcia; 2026-01-25; USD 365.00; Lead
-4160,duplicate_key,HANA.LIM.4159@EXAMPLE.COM; Ada Santos; 2026-09-17; USD 385.00; Lead
-4180,duplicate_key,DIEGO.CRUZ.4179@EXAMPLE.COM; Elena Cruz; 2026-05-09; USD 405.00; Lead
+4159,duplicate_key,hana.lim.4159@example.com; Hana Lim; 2026-08-16; PHP 22272.00; Won
+4179,duplicate_key,diego.cruz.4179@example.com; Diego Cruz; 2026-04-08; PHP 23432.00; Won
 4200,crm_sales_10k.csv:4200:empty_row,; ; ; ; 
-4220,duplicate_key,DIEGO.LIM.4219@EXAMPLE.COM; Elena Lim; 2026-09-21; USD 445.00; Lead
-4240,duplicate_key,HANA.REYES.4239@EXAMPLE.COM; Ada Cruz; 2026-05-13; USD 465.00; Lead
+4219,duplicate_key,diego.lim.4219@example.com; Diego Lim; 2026-08-20; PHP 25752.00; Won
+4239,duplicate_key,hana.reyes.4239@example.com; Hana Reyes; 2026-04-12; PHP 26912.00; Won
 4250,crm_sales_10k.csv:4250:column_count_mismatch,badrow4250@example.com; Short Row
 4260,duplicate_key,DIEGO.MENDOZA.4259@EXAMPLE.COM; Elena Mendoza; 2026-01-05; USD 485.00; Lead
-4280,duplicate_key,HANA.TORRES.4279@EXAMPLE.COM; Ada Lim; 2026-09-25; USD 505.00; Lead
-4300,duplicate_key,DIEGO.REYES.4299@EXAMPLE.COM; Elena Reyes; 2026-05-17; USD 525.00; Lead
+4279,duplicate_key,hana.torres.4279@example.com; Hana Torres; 2026-08-24; PHP 29232.00; Won
+4299,duplicate_key,diego.reyes.4299@example.com; Diego Reyes; 2026-04-16; PHP 30392.00; Won
 4320,duplicate_key,HANA.BAUTISTA.4319@EXAMPLE.COM; Ada Mendoza; 2026-01-09; USD 545.00; Lead
-4340,duplicate_key,DIEGO.TORRES.4339@EXAMPLE.COM; Elena Torres; 2026-09-01; USD 565.00; Lead
-4360,duplicate_key,HANA.SANTOS.4359@EXAMPLE.COM; Ada Reyes; 2026-05-21; USD 585.00; Lead
+4339,duplicate_key,diego.torres.4339@example.com; Diego Torres; 2026-08-28; PHP 32712.00; Won
+4359,duplicate_key,hana.santos.4359@example.com; Hana Santos; 2026-04-20; PHP 33872.00; Won
 4380,duplicate_key,DIEGO.BAUTISTA.4379@EXAMPLE.COM; Elena Bautista; 2026-01-13; USD 605.00; Lead
 4400,crm_sales_10k.csv:4400:empty_row,; ; ; ; 
-4420,duplicate_key,DIEGO.SANTOS.4419@EXAMPLE.COM; Elena Santos; 2026-05-25; USD 645.00; Lead
+4419,duplicate_key,diego.santos.4419@example.com; Diego Santos; 2026-04-24; PHP 37352.00; Won
 4440,duplicate_key,HANA.CRUZ.4439@EXAMPLE.COM; Ada Bautista; 2026-01-17; USD 665.00; Lead
-4460,duplicate_key,DIEGO.GARCIA.4459@EXAMPLE.COM; Elena Garcia; 2026-09-09; USD 685.00; Lead
-4480,duplicate_key,HANA.LIM.4479@EXAMPLE.COM; Ada Santos; 2026-05-01; USD 705.00; Lead
+4459,duplicate_key,diego.garcia.4459@example.com; Diego Garcia; 2026-08-08; PHP 39672.00; Won
+4479,duplicate_key,hana.lim.4479@example.com; Hana Lim; 2026-04-28; PHP 40832.00; Won
 4500,crm_sales_10k.csv:4500:column_count_mismatch,badrow4500@example.com; Short Row
-4520,duplicate_key,HANA.MENDOZA.4519@EXAMPLE.COM; Ada Garcia; 2026-09-13; USD 745.00; Lead
-4540,duplicate_key,DIEGO.LIM.4539@EXAMPLE.COM; Elena Lim; 2026-05-05; USD 765.00; Lead
+4519,duplicate_key,hana.mendoza.4519@example.com; Hana Mendoza; 2026-08-12; PHP 43152.00; Won
+4539,duplicate_key,diego.lim.4539@example.com; Diego Lim; 2026-04-04; PHP 44312.00; Won
 4560,duplicate_key,HANA.REYES.4559@EXAMPLE.COM; Ada Cruz; 2026-01-25; USD 785.00; Lead
-4580,duplicate_key,DIEGO.MENDOZA.4579@EXAMPLE.COM; Elena Mendoza; 2026-09-17; USD 805.00; Lead
+4579,duplicate_key,diego.mendoza.4579@example.com; Diego Mendoza; 2026-08-16; PHP 46632.00; Won
 4600,crm_sales_10k.csv:4600:empty_row,; ; ; ; 
 4620,duplicate_key,DIEGO.REYES.4619@EXAMPLE.COM; Elena Reyes; 2026-01-01; USD 845.00; Lead
-4640,duplicate_key,HANA.BAUTISTA.4639@EXAMPLE.COM; Ada Mendoza; 2026-09-21; USD 865.00; Lead
-4660,duplicate_key,DIEGO.TORRES.4659@EXAMPLE.COM; Elena Torres; 2026-05-13; USD 885.00; Lead
+4639,duplicate_key,hana.bautista.4639@example.com; Hana Bautista; 2026-08-20; PHP 50112.00; Won
+4659,duplicate_key,diego.torres.4659@example.com; Diego Torres; 2026-04-12; PHP 51272.00; Won
 4680,duplicate_key,HANA.SANTOS.4679@EXAMPLE.COM; Ada Reyes; 2026-01-05; USD 905.00; Lead
-4700,duplicate_key,DIEGO.BAUTISTA.4699@EXAMPLE.COM; Elena Bautista; 2026-09-25; USD 925.00; Lead
-4720,duplicate_key,HANA.GARCIA.4719@EXAMPLE.COM; Ada Torres; 2026-05-17; USD 945.00; Lead
+4699,duplicate_key,diego.bautista.4699@example.com; Diego Bautista; 2026-08-24; PHP 53592.00; Won
+4719,duplicate_key,hana.garcia.4719@example.com; Hana Garcia; 2026-04-16; PHP 54752.00; Won
 4740,duplicate_key,DIEGO.SANTOS.4739@EXAMPLE.COM; Elena Santos; 2026-01-09; USD 965.00; Lead
 4750,crm_sales_10k.csv:4750:column_count_mismatch,badrow4750@example.com; Short Row
-4760,duplicate_key,HANA.CRUZ.4759@EXAMPLE.COM; Ada Bautista; 2026-09-01; USD 985.00; Lead
-4780,duplicate_key,DIEGO.GARCIA.4779@EXAMPLE.COM; Elena Garcia; 2026-05-21; USD 50.00; Lead
+4759,duplicate_key,hana.cruz.4759@example.com; Hana Cruz; 2026-08-28; PHP 57072.00; Won
+4779,duplicate_key,diego.garcia.4779@example.com; Diego Garcia; 2026-04-20; PHP 2842.00; Won
 4800,crm_sales_10k.csv:4800:empty_row,; ; ; ; 
-4820,duplicate_key,DIEGO.CRUZ.4819@EXAMPLE.COM; Elena Cruz; 2026-09-05; USD 90.00; Lead
-4840,duplicate_key,HANA.MENDOZA.4839@EXAMPLE.COM; Ada Garcia; 2026-05-25; USD 110.00; Lead
+4819,duplicate_key,diego.cruz.4819@example.com; Diego Cruz; 2026-08-04; PHP 5162.00; Won
+4839,duplicate_key,hana.mendoza.4839@example.com; Hana Mendoza; 2026-04-24; PHP 6322.00; Won
 4860,duplicate_key,DIEGO.LIM.4859@EXAMPLE.COM; Elena Lim; 2026-01-17; USD 130.00; Lead
-4880,duplicate_key,HANA.REYES.4879@EXAMPLE.COM; Ada Cruz; 2026-09-09; USD 150.00; Lead
-4900,duplicate_key,DIEGO.MENDOZA.4899@EXAMPLE.COM; Elena Mendoza; 2026-05-01; USD 170.00; Lead
+4879,duplicate_key,hana.reyes.4879@example.com; Hana Reyes; 2026-08-08; PHP 8642.00; Won
+4899,duplicate_key,diego.mendoza.4899@example.com; Diego Mendoza; 2026-04-28; PHP 9802.00; Won
 4920,duplicate_key,HANA.TORRES.4919@EXAMPLE.COM; Ada Lim; 2026-01-21; USD 190.00; Lead
-4940,duplicate_key,DIEGO.REYES.4939@EXAMPLE.COM; Elena Reyes; 2026-09-13; USD 210.00; Lead
-4960,duplicate_key,HANA.BAUTISTA.4959@EXAMPLE.COM; Ada Mendoza; 2026-05-05; USD 230.00; Lead
+4939,duplicate_key,diego.reyes.4939@example.com; Diego Reyes; 2026-08-12; PHP 12122.00; Won
+4959,duplicate_key,hana.bautista.4959@example.com; Hana Bautista; 2026-04-04; PHP 13282.00; Won
 4980,duplicate_key,DIEGO.TORRES.4979@EXAMPLE.COM; Elena Torres; 2026-01-25; USD 250.00; Lead
 5000,crm_sales_10k.csv:5000:empty_row,; ; ; ; 
-5020,duplicate_key,DIEGO.BAUTISTA.5019@EXAMPLE.COM; Elena Bautista; 2026-05-09; USD 290.00; Lead
+5019,duplicate_key,diego.bautista.5019@example.com; Diego Bautista; 2026-04-08; PHP 16762.00; Won
 5040,duplicate_key,HANA.GARCIA.5039@EXAMPLE.COM; Ada Torres; 2026-01-01; USD 310.00; Lead
-5060,duplicate_key,DIEGO.SANTOS.5059@EXAMPLE.COM; Elena Santos; 2026-09-21; USD 330.00; Lead
-5080,duplicate_key,HANA.CRUZ.5079@EXAMPLE.COM; Ada Bautista; 2026-05-13; USD 350.00; Lead
+5059,duplicate_key,diego.santos.5059@example.com; Diego Santos; 2026-08-20; PHP 19082.00; Won
+5079,duplicate_key,hana.cruz.5079@example.com; Hana Cruz; 2026-04-12; PHP 20242.00; Won
 5100,invalid_currency:deal_value,DIEGO.GARCIA.5099@EXAMPLE.COM; Elena Garcia; 01/05/2026; PENDING; Lead
-5120,duplicate_key,HANA.LIM.5119@EXAMPLE.COM; Ada Santos; 2026-09-25; USD 390.00; Lead
-5140,duplicate_key,DIEGO.CRUZ.5139@EXAMPLE.COM; Elena Cruz; 2026-05-17; USD 410.00; Lead
+5119,duplicate_key,hana.lim.5119@example.com; Hana Lim; 2026-08-24; PHP 22562.00; Won
+5139,duplicate_key,diego.cruz.5139@example.com; Diego Cruz; 2026-04-16; PHP 23722.00; Won
 5160,duplicate_key,HANA.MENDOZA.5159@EXAMPLE.COM; Ada Garcia; 2026-01-09; USD 430.00; Lead
-5180,duplicate_key,DIEGO.LIM.5179@EXAMPLE.COM; Elena Lim; 2026-09-01; USD 450.00; Lead
+5179,duplicate_key,diego.lim.5179@example.com; Diego Lim; 2026-08-28; PHP 26042.00; Won
 5200,crm_sales_10k.csv:5200:empty_row,; ; ; ; 
 5220,duplicate_key,DIEGO.MENDOZA.5219@EXAMPLE.COM; Elena Mendoza; 2026-01-13; USD 490.00; Lead
-5240,duplicate_key,HANA.TORRES.5239@EXAMPLE.COM; Ada Lim; 2026-09-05; USD 510.00; Lead
+5239,duplicate_key,hana.torres.5239@example.com; Hana Torres; 2026-08-04; PHP 29522.00; Won
 5250,crm_sales_10k.csv:5250:column_count_mismatch,badrow5250@example.com; Short Row
-5260,duplicate_key,DIEGO.REYES.5259@EXAMPLE.COM; Elena Reyes; 2026-05-25; USD 530.00; Lead
+5259,duplicate_key,diego.reyes.5259@example.com; Diego Reyes; 2026-04-24; PHP 30682.00; Won
 5280,duplicate_key,HANA.BAUTISTA.5279@EXAMPLE.COM; Ada Mendoza; 2026-01-17; USD 550.00; Lead
-5300,duplicate_key,DIEGO.TORRES.5299@EXAMPLE.COM; Elena Torres; 2026-09-09; USD 570.00; Lead
-5320,duplicate_key,HANA.SANTOS.5319@EXAMPLE.COM; Ada Reyes; 2026-05-01; USD 590.00; Lead
+5299,duplicate_key,diego.torres.5299@example.com; Diego Torres; 2026-08-08; PHP 33002.00; Won
+5319,duplicate_key,hana.santos.5319@example.com; Hana Santos; 2026-04-28; PHP 34162.00; Won
 5340,duplicate_key,DIEGO.BAUTISTA.5339@EXAMPLE.COM; Elena Bautista; 2026-01-21; USD 610.00; Lead
-5360,duplicate_key,HANA.GARCIA.5359@EXAMPLE.COM; Ada Torres; 2026-09-13; USD 630.00; Lead
-5380,duplicate_key,DIEGO.SANTOS.5379@EXAMPLE.COM; Elena Santos; 2026-05-05; USD 650.00; Lead
+5359,duplicate_key,hana.garcia.5359@example.com; Hana Garcia; 2026-08-12; PHP 36482.00; Won
+5379,duplicate_key,diego.santos.5379@example.com; Diego Santos; 2026-04-04; PHP 37642.00; Won
 5400,crm_sales_10k.csv:5400:empty_row,; ; ; ; 
-5420,duplicate_key,DIEGO.GARCIA.5419@EXAMPLE.COM; Elena Garcia; 2026-09-17; USD 690.00; Lead
-5440,duplicate_key,HANA.LIM.5439@EXAMPLE.COM; Ada Santos; 2026-05-09; USD 710.00; Lead
+5419,duplicate_key,diego.garcia.5419@example.com; Diego Garcia; 2026-08-16; PHP 39962.00; Won
+5439,duplicate_key,hana.lim.5439@example.com; Hana Lim; 2026-04-08; PHP 41122.00; Won
 5460,duplicate_key,DIEGO.CRUZ.5459@EXAMPLE.COM; Elena Cruz; 2026-01-01; USD 730.00; Lead
-5480,duplicate_key,HANA.MENDOZA.5479@EXAMPLE.COM; Ada Garcia; 2026-09-21; USD 750.00; Lead
+5479,duplicate_key,hana.mendoza.5479@example.com; Hana Mendoza; 2026-08-20; PHP 43442.00; Won
 5500,crm_sales_10k.csv:5500:column_count_mismatch,badrow5500@example.com; Short Row
 5520,duplicate_key,HANA.REYES.5519@EXAMPLE.COM; Ada Cruz; 2026-01-05; USD 790.00; Lead
-5540,duplicate_key,DIEGO.MENDOZA.5539@EXAMPLE.COM; Elena Mendoza; 2026-09-25; USD 810.00; Lead
-5560,duplicate_key,HANA.TORRES.5559@EXAMPLE.COM; Ada Lim; 2026-05-17; USD 830.00; Lead
+5539,duplicate_key,diego.mendoza.5539@example.com; Diego Mendoza; 2026-08-24; PHP 46922.00; Won
+5559,duplicate_key,hana.torres.5559@example.com; Hana Torres; 2026-04-16; PHP 48082.00; Won
 5580,duplicate_key,DIEGO.REYES.5579@EXAMPLE.COM; Elena Reyes; 2026-01-09; USD 850.00; Lead
 5600,crm_sales_10k.csv:5600:empty_row,; ; ; ; 
-5620,duplicate_key,DIEGO.TORRES.5619@EXAMPLE.COM; Elena Torres; 2026-05-21; USD 890.00; Lead
+5619,duplicate_key,diego.torres.5619@example.com; Diego Torres; 2026-04-20; PHP 51562.00; Won
 5640,duplicate_key,HANA.SANTOS.5639@EXAMPLE.COM; Ada Reyes; 2026-01-13; USD 910.00; Lead
-5660,duplicate_key,DIEGO.BAUTISTA.5659@EXAMPLE.COM; Elena Bautista; 2026-09-05; USD 930.00; Lead
-5680,duplicate_key,HANA.GARCIA.5679@EXAMPLE.COM; Ada Torres; 2026-05-25; USD 950.00; Lead
+5659,duplicate_key,diego.bautista.5659@example.com; Diego Bautista; 2026-08-04; PHP 53882.00; Won
+5679,duplicate_key,hana.garcia.5679@example.com; Hana Garcia; 2026-04-24; PHP 55042.00; Won
 5700,duplicate_key,DIEGO.SANTOS.5699@EXAMPLE.COM; Elena Santos; 2026-01-17; USD 970.00; Lead
-5720,duplicate_key,HANA.CRUZ.5719@EXAMPLE.COM; Ada Bautista; 2026-09-09; USD 990.00; Lead
-5740,duplicate_key,DIEGO.GARCIA.5739@EXAMPLE.COM; Elena Garcia; 2026-05-01; USD 55.00; Lead
+5719,duplicate_key,hana.cruz.5719@example.com; Hana Cruz; 2026-08-08; PHP 57362.00; Won
+5739,duplicate_key,diego.garcia.5739@example.com; Diego Garcia; 2026-04-28; PHP 3132.00; Won
 5750,crm_sales_10k.csv:5750:column_count_mismatch,badrow5750@example.com; Short Row
 5760,duplicate_key,HANA.LIM.5759@EXAMPLE.COM; Ada Santos; 2026-01-21; USD 75.00; Lead
-5780,duplicate_key,DIEGO.CRUZ.5779@EXAMPLE.COM; Elena Cruz; 2026-09-13; USD 95.00; Lead
+5779,duplicate_key,diego.cruz.5779@example.com; Diego Cruz; 2026-08-12; PHP 5452.00; Won
 5800,crm_sales_10k.csv:5800:empty_row,; ; ; ; 
 5820,duplicate_key,DIEGO.LIM.5819@EXAMPLE.COM; Elena Lim; 2026-01-25; USD 135.00; Lead
-5840,duplicate_key,HANA.REYES.5839@EXAMPLE.COM; Ada Cruz; 2026-09-17; USD 155.00; Lead
-5860,duplicate_key,DIEGO.MENDOZA.5859@EXAMPLE.COM; Elena Mendoza; 2026-05-09; USD 175.00; Lead
+5839,duplicate_key,hana.reyes.5839@example.com; Hana Reyes; 2026-08-16; PHP 8932.00; Won
+5859,duplicate_key,diego.mendoza.5859@example.com; Diego Mendoza; 2026-04-08; PHP 10092.00; Won
 5880,duplicate_key,HANA.TORRES.5879@EXAMPLE.COM; Ada Lim; 2026-01-01; USD 195.00; Lead
-5900,duplicate_key,DIEGO.REYES.5899@EXAMPLE.COM; Elena Reyes; 2026-09-21; USD 215.00; Lead
-5920,duplicate_key,HANA.BAUTISTA.5919@EXAMPLE.COM; Ada Mendoza; 2026-05-13; USD 235.00; Lead
+5899,duplicate_key,diego.reyes.5899@example.com; Diego Reyes; 2026-08-20; PHP 12412.00; Won
+5919,duplicate_key,hana.bautista.5919@example.com; Hana Bautista; 2026-04-12; PHP 13572.00; Won
 5940,duplicate_key,DIEGO.TORRES.5939@EXAMPLE.COM; Elena Torres; 2026-01-05; USD 255.00; Lead
-5960,duplicate_key,HANA.SANTOS.5959@EXAMPLE.COM; Ada Reyes; 2026-09-25; USD 275.00; Lead
-5980,duplicate_key,DIEGO.BAUTISTA.5979@EXAMPLE.COM; Elena Bautista; 2026-05-17; USD 295.00; Lead
+5959,duplicate_key,hana.santos.5959@example.com; Hana Santos; 2026-08-24; PHP 15892.00; Won
+5979,duplicate_key,diego.bautista.5979@example.com; Diego Bautista; 2026-04-16; PHP 17052.00; Won
 6000,crm_sales_10k.csv:6000:empty_row,; ; ; ; 
-6020,duplicate_key,DIEGO.SANTOS.6019@EXAMPLE.COM; Elena Santos; 2026-09-01; USD 335.00; Lead
-6040,duplicate_key,HANA.CRUZ.6039@EXAMPLE.COM; Ada Bautista; 2026-05-21; USD 355.00; Lead
+6019,duplicate_key,diego.santos.6019@example.com; Diego Santos; 2026-08-28; PHP 19372.00; Won
+6039,duplicate_key,hana.cruz.6039@example.com; Hana Cruz; 2026-04-20; PHP 20532.00; Won
 6060,duplicate_key,DIEGO.GARCIA.6059@EXAMPLE.COM; Elena Garcia; 2026-01-13; USD 375.00; Lead
-6080,duplicate_key,HANA.LIM.6079@EXAMPLE.COM; Ada Santos; 2026-09-05; USD 395.00; Lead
+6079,duplicate_key,hana.lim.6079@example.com; Hana Lim; 2026-08-04; PHP 22852.00; Won
 6100,invalid_currency:deal_value,DIEGO.CRUZ.6099@EXAMPLE.COM; Elena Cruz; 25-May-26; PENDING; Lead
 6120,duplicate_key,HANA.MENDOZA.6119@EXAMPLE.COM; Ada Garcia; 2026-01-17; USD 435.00; Lead
-6140,duplicate_key,DIEGO.LIM.6139@EXAMPLE.COM; Elena Lim; 2026-09-09; USD 455.00; Lead
-6160,duplicate_key,HANA.REYES.6159@EXAMPLE.COM; Ada Cruz; 2026-05-01; USD 475.00; Lead
+6139,duplicate_key,diego.lim.6139@example.com; Diego Lim; 2026-08-08; PHP 26332.00; Won
+6159,duplicate_key,hana.reyes.6159@example.com; Hana Reyes; 2026-04-28; PHP 27492.00; Won
 6180,duplicate_key,DIEGO.MENDOZA.6179@EXAMPLE.COM; Elena Mendoza; 2026-01-21; USD 495.00; Lead
 6200,crm_sales_10k.csv:6200:empty_row,; ; ; ; 
-6220,duplicate_key,DIEGO.REYES.6219@EXAMPLE.COM; Elena Reyes; 2026-05-05; USD 535.00; Lead
+6219,duplicate_key,diego.reyes.6219@example.com; Diego Reyes; 2026-04-04; PHP 30972.00; Won
 6240,duplicate_key,HANA.BAUTISTA.6239@EXAMPLE.COM; Ada Mendoza; 2026-01-25; USD 555.00; Lead
 6250,crm_sales_10k.csv:6250:column_count_mismatch,badrow6250@example.com; Short Row
-6260,duplicate_key,DIEGO.TORRES.6259@EXAMPLE.COM; Elena Torres; 2026-09-17; USD 575.00; Lead
-6280,duplicate_key,HANA.SANTOS.6279@EXAMPLE.COM; Ada Reyes; 2026-05-09; USD 595.00; Lead
+6259,duplicate_key,diego.torres.6259@example.com; Diego Torres; 2026-08-16; PHP 33292.00; Won
+6279,duplicate_key,hana.santos.6279@example.com; Hana Santos; 2026-04-08; PHP 34452.00; Won
 6300,duplicate_key,DIEGO.BAUTISTA.6299@EXAMPLE.COM; Elena Bautista; 2026-01-01; USD 615.00; Lead
-6320,duplicate_key,HANA.GARCIA.6319@EXAMPLE.COM; Ada Torres; 2026-09-21; USD 635.00; Lead
-6340,duplicate_key,DIEGO.SANTOS.6339@EXAMPLE.COM; Elena Santos; 2026-05-13; USD 655.00; Lead
+6319,duplicate_key,hana.garcia.6319@example.com; Hana Garcia; 2026-08-20; PHP 36772.00; Won
+6339,duplicate_key,diego.santos.6339@example.com; Diego Santos; 2026-04-12; PHP 37932.00; Won
 6360,duplicate_key,HANA.CRUZ.6359@EXAMPLE.COM; Ada Bautista; 2026-01-05; USD 675.00; Lead
-6380,duplicate_key,DIEGO.GARCIA.6379@EXAMPLE.COM; Elena Garcia; 2026-09-25; USD 695.00; Lead
+6379,duplicate_key,diego.garcia.6379@example.com; Diego Garcia; 2026-08-24; PHP 40252.00; Won
 6400,crm_sales_10k.csv:6400:empty_row,; ; ; ; 
 6420,duplicate_key,DIEGO.CRUZ.6419@EXAMPLE.COM; Elena Cruz; 2026-01-09; USD 735.00; Lead
-6440,duplicate_key,HANA.MENDOZA.6439@EXAMPLE.COM; Ada Garcia; 2026-09-01; USD 755.00; Lead
-6460,duplicate_key,DIEGO.LIM.6459@EXAMPLE.COM; Elena Lim; 2026-05-21; USD 775.00; Lead
+6439,duplicate_key,hana.mendoza.6439@example.com; Hana Mendoza; 2026-08-28; PHP 43732.00; Won
+6459,duplicate_key,diego.lim.6459@example.com; Diego Lim; 2026-04-20; PHP 44892.00; Won
 6480,duplicate_key,HANA.REYES.6479@EXAMPLE.COM; Ada Cruz; 2026-01-13; USD 795.00; Lead
 6500,crm_sales_10k.csv:6500:column_count_mismatch,badrow6500@example.com; Short Row
-6520,duplicate_key,HANA.TORRES.6519@EXAMPLE.COM; Ada Lim; 2026-05-25; USD 835.00; Lead
+6519,duplicate_key,hana.torres.6519@example.com; Hana Torres; 2026-04-24; PHP 48372.00; Won
 6540,duplicate_key,DIEGO.REYES.6539@EXAMPLE.COM; Elena Reyes; 2026-01-17; USD 855.00; Lead
-6560,duplicate_key,HANA.BAUTISTA.6559@EXAMPLE.COM; Ada Mendoza; 2026-09-09; USD 875.00; Lead
-6580,duplicate_key,DIEGO.TORRES.6579@EXAMPLE.COM; Elena Torres; 2026-05-01; USD 895.00; Lead
+6559,duplicate_key,hana.bautista.6559@example.com; Hana Bautista; 2026-08-08; PHP 50692.00; Won
+6579,duplicate_key,diego.torres.6579@example.com; Diego Torres; 2026-04-28; PHP 51852.00; Won
 6600,crm_sales_10k.csv:6600:empty_row,; ; ; ; 
-6620,duplicate_key,DIEGO.BAUTISTA.6619@EXAMPLE.COM; Elena Bautista; 2026-09-13; USD 935.00; Lead
-6640,duplicate_key,HANA.GARCIA.6639@EXAMPLE.COM; Ada Torres; 2026-05-05; USD 955.00; Lead
+6619,duplicate_key,diego.bautista.6619@example.com; Diego Bautista; 2026-08-12; PHP 54172.00; Won
+6639,duplicate_key,hana.garcia.6639@example.com; Hana Garcia; 2026-04-04; PHP 55332.00; Won
 6660,duplicate_key,DIEGO.SANTOS.6659@EXAMPLE.COM; Elena Santos; 2026-01-25; USD 975.00; Lead
-6680,duplicate_key,HANA.CRUZ.6679@EXAMPLE.COM; Ada Bautista; 2026-09-17; USD 995.00; Lead
-6700,duplicate_key,DIEGO.GARCIA.6699@EXAMPLE.COM; Elena Garcia; 2026-05-09; USD 60.00; Lead
+6679,duplicate_key,hana.cruz.6679@example.com; Hana Cruz; 2026-08-16; PHP 57652.00; Won
+6699,duplicate_key,diego.garcia.6699@example.com; Diego Garcia; 2026-04-08; PHP 3422.00; Won
 6720,duplicate_key,HANA.LIM.6719@EXAMPLE.COM; Ada Santos; 2026-01-01; USD 80.00; Lead
-6740,duplicate_key,DIEGO.CRUZ.6739@EXAMPLE.COM; Elena Cruz; 2026-09-21; USD 100.00; Lead
+6739,duplicate_key,diego.cruz.6739@example.com; Diego Cruz; 2026-08-20; PHP 5742.00; Won
 6750,crm_sales_10k.csv:6750:column_count_mismatch,badrow6750@example.com; Short Row
-6760,duplicate_key,HANA.MENDOZA.6759@EXAMPLE.COM; Ada Garcia; 2026-05-13; USD 120.00; Lead
+6759,duplicate_key,hana.mendoza.6759@example.com; Hana Mendoza; 2026-04-12; PHP 6902.00; Won
 6780,duplicate_key,DIEGO.LIM.6779@EXAMPLE.COM; Elena Lim; 2026-01-05; USD 140.00; Lead
 6800,crm_sales_10k.csv:6800:empty_row,; ; ; ; 
-6820,duplicate_key,DIEGO.MENDOZA.6819@EXAMPLE.COM; Elena Mendoza; 2026-05-17; USD 180.00; Lead
+6819,duplicate_key,diego.mendoza.6819@example.com; Diego Mendoza; 2026-04-16; PHP 10382.00; Won
 6840,duplicate_key,HANA.TORRES.6839@EXAMPLE.COM; Ada Lim; 2026-01-09; USD 200.00; Lead
-6860,duplicate_key,DIEGO.REYES.6859@EXAMPLE.COM; Elena Reyes; 2026-09-01; USD 220.00; Lead
-6880,duplicate_key,HANA.BAUTISTA.6879@EXAMPLE.COM; Ada Mendoza; 2026-05-21; USD 240.00; Lead
+6859,duplicate_key,diego.reyes.6859@example.com; Diego Reyes; 2026-08-28; PHP 12702.00; Won
+6879,duplicate_key,hana.bautista.6879@example.com; Hana Bautista; 2026-04-20; PHP 13862.00; Won
 6900,duplicate_key,DIEGO.TORRES.6899@EXAMPLE.COM; Elena Torres; 2026-01-13; USD 260.00; Lead
-6920,duplicate_key,HANA.SANTOS.6919@EXAMPLE.COM; Ada Reyes; 2026-09-05; USD 280.00; Lead
-6940,duplicate_key,DIEGO.BAUTISTA.6939@EXAMPLE.COM; Elena Bautista; 2026-05-25; USD 300.00; Lead
+6919,duplicate_key,hana.santos.6919@example.com; Hana Santos; 2026-08-04; PHP 16182.00; Won
+6939,duplicate_key,diego.bautista.6939@example.com; Diego Bautista; 2026-04-24; PHP 17342.00; Won
 6960,duplicate_key,HANA.GARCIA.6959@EXAMPLE.COM; Ada Torres; 2026-01-17; USD 320.00; Lead
-6980,duplicate_key,DIEGO.SANTOS.6979@EXAMPLE.COM; Elena Santos; 2026-09-09; USD 340.00; Lead
+6979,duplicate_key,diego.santos.6979@example.com; Diego Santos; 2026-08-08; PHP 19662.00; Won
 7000,crm_sales_10k.csv:7000:empty_row,; ; ; ; 
 7020,duplicate_key,DIEGO.GARCIA.7019@EXAMPLE.COM; Elena Garcia; 2026-01-21; USD 380.00; Lead
-7040,duplicate_key,HANA.LIM.7039@EXAMPLE.COM; Ada Santos; 2026-09-13; USD 400.00; Lead
-7060,duplicate_key,DIEGO.CRUZ.7059@EXAMPLE.COM; Elena Cruz; 2026-05-05; USD 420.00; Lead
+7039,duplicate_key,hana.lim.7039@example.com; Hana Lim; 2026-08-12; PHP 23142.00; Won
+7059,duplicate_key,diego.cruz.7059@example.com; Diego Cruz; 2026-04-04; PHP 24302.00; Won
 7080,duplicate_key,HANA.MENDOZA.7079@EXAMPLE.COM; Ada Garcia; 2026-01-25; USD 440.00; Lead
 7100,invalid_currency:deal_value,DIEGO.LIM.7099@EXAMPLE.COM; Elena Lim; 2026-09-17; PENDING; Lead
-7120,duplicate_key,HANA.REYES.7119@EXAMPLE.COM; Ada Cruz; 2026-05-09; USD 480.00; Lead
+7119,duplicate_key,hana.reyes.7119@example.com; Hana Reyes; 2026-04-08; PHP 27782.00; Won
 7140,duplicate_key,DIEGO.MENDOZA.7139@EXAMPLE.COM; Elena Mendoza; 2026-01-01; USD 500.00; Lead
-7160,duplicate_key,HANA.TORRES.7159@EXAMPLE.COM; Ada Lim; 2026-09-21; USD 520.00; Lead
-7180,duplicate_key,DIEGO.REYES.7179@EXAMPLE.COM; Elena Reyes; 2026-05-13; USD 540.00; Lead
+7159,duplicate_key,hana.torres.7159@example.com; Hana Torres; 2026-08-20; PHP 30102.00; Won
+7179,duplicate_key,diego.reyes.7179@example.com; Diego Reyes; 2026-04-12; PHP 31262.00; Won
 7200,crm_sales_10k.csv:7200:empty_row,; ; ; ; 
-7220,duplicate_key,DIEGO.TORRES.7219@EXAMPLE.COM; Elena Torres; 2026-09-25; USD 580.00; Lead
-7240,duplicate_key,HANA.SANTOS.7239@EXAMPLE.COM; Ada Reyes; 2026-05-17; USD 600.00; Lead
+7219,duplicate_key,diego.torres.7219@example.com; Diego Torres; 2026-08-24; PHP 33582.00; Won
+7239,duplicate_key,hana.santos.7239@example.com; Hana Santos; 2026-04-16; PHP 34742.00; Won
 7250,crm_sales_10k.csv:7250:column_count_mismatch,badrow7250@example.com; Short Row
 7260,duplicate_key,DIEGO.BAUTISTA.7259@EXAMPLE.COM; Elena Bautista; 2026-01-09; USD 620.00; Lead
-7280,duplicate_key,HANA.GARCIA.7279@EXAMPLE.COM; Ada Torres; 2026-09-01; USD 640.00; Lead
-7300,duplicate_key,DIEGO.SANTOS.7299@EXAMPLE.COM; Elena Santos; 2026-05-21; USD 660.00; Lead
+7279,duplicate_key,hana.garcia.7279@example.com; Hana Garcia; 2026-08-28; PHP 37062.00; Won
+7299,duplicate_key,diego.santos.7299@example.com; Diego Santos; 2026-04-20; PHP 38222.00; Won
 7320,duplicate_key,HANA.CRUZ.7319@EXAMPLE.COM; Ada Bautista; 2026-01-13; USD 680.00; Lead
-7340,duplicate_key,DIEGO.GARCIA.7339@EXAMPLE.COM; Elena Garcia; 2026-09-05; USD 700.00; Lead
-7360,duplicate_key,HANA.LIM.7359@EXAMPLE.COM; Ada Santos; 2026-05-25; USD 720.00; Lead
+7339,duplicate_key,diego.garcia.7339@example.com; Diego Garcia; 2026-08-04; PHP 40542.00; Won
+7359,duplicate_key,hana.lim.7359@example.com; Hana Lim; 2026-04-24; PHP 41702.00; Won
 7380,duplicate_key,DIEGO.CRUZ.7379@EXAMPLE.COM; Elena Cruz; 2026-01-17; USD 740.00; Lead
 7400,crm_sales_10k.csv:7400:empty_row,; ; ; ; 
-7420,duplicate_key,DIEGO.LIM.7419@EXAMPLE.COM; Elena Lim; 2026-05-01; USD 780.00; Lead
+7419,duplicate_key,diego.lim.7419@example.com; Diego Lim; 2026-04-28; PHP 45182.00; Won
 7440,duplicate_key,HANA.REYES.7439@EXAMPLE.COM; Ada Cruz; 2026-01-21; USD 800.00; Lead
-7460,duplicate_key,DIEGO.MENDOZA.7459@EXAMPLE.COM; Elena Mendoza; 2026-09-13; USD 820.00; Lead
-7480,duplicate_key,HANA.TORRES.7479@EXAMPLE.COM; Ada Lim; 2026-05-05; USD 840.00; Lead
+7459,duplicate_key,diego.mendoza.7459@example.com; Diego Mendoza; 2026-08-12; PHP 47502.00; Won
+7479,duplicate_key,hana.torres.7479@example.com; Hana Torres; 2026-04-04; PHP 48662.00; Won
 7500,crm_sales_10k.csv:7500:column_count_mismatch,badrow7500@example.com; Short Row
-7520,duplicate_key,HANA.BAUTISTA.7519@EXAMPLE.COM; Ada Mendoza; 2026-09-17; USD 880.00; Lead
-7540,duplicate_key,DIEGO.TORRES.7539@EXAMPLE.COM; Elena Torres; 2026-05-09; USD 900.00; Lead
+7519,duplicate_key,hana.bautista.7519@example.com; Hana Bautista; 2026-08-16; PHP 50982.00; Won
+7539,duplicate_key,diego.torres.7539@example.com; Diego Torres; 2026-04-08; PHP 52142.00; Won
 7560,duplicate_key,HANA.SANTOS.7559@EXAMPLE.COM; Ada Reyes; 2026-01-01; USD 920.00; Lead
-7580,duplicate_key,DIEGO.BAUTISTA.7579@EXAMPLE.COM; Elena Bautista; 2026-09-21; USD 940.00; Lead
+7579,duplicate_key,diego.bautista.7579@example.com; Diego Bautista; 2026-08-20; PHP 54462.00; Won
 7600,crm_sales_10k.csv:7600:empty_row,; ; ; ; 
 7620,duplicate_key,DIEGO.SANTOS.7619@EXAMPLE.COM; Elena Santos; 2026-01-05; USD 980.00; Lead
-7640,duplicate_key,HANA.CRUZ.7639@EXAMPLE.COM; Ada Bautista; 2026-09-25; USD 45.00; Lead
-7660,duplicate_key,DIEGO.GARCIA.7659@EXAMPLE.COM; Elena Garcia; 2026-05-17; USD 65.00; Lead
+7639,duplicate_key,hana.cruz.7639@example.com; Hana Cruz; 2026-08-24; PHP 57942.00; Won
+7659,duplicate_key,diego.garcia.7659@example.com; Diego Garcia; 2026-04-16; PHP 3712.00; Won
 7680,duplicate_key,HANA.LIM.7679@EXAMPLE.COM; Ada Santos; 2026-01-09; USD 85.00; Lead
-7700,duplicate_key,DIEGO.CRUZ.7699@EXAMPLE.COM; Elena Cruz; 2026-09-01; USD 105.00; Lead
-7720,duplicate_key,HANA.MENDOZA.7719@EXAMPLE.COM; Ada Garcia; 2026-05-21; USD 125.00; Lead
+7699,duplicate_key,diego.cruz.7699@example.com; Diego Cruz; 2026-08-28; PHP 6032.00; Won
+7719,duplicate_key,hana.mendoza.7719@example.com; Hana Mendoza; 2026-04-20; PHP 7192.00; Won
 7740,duplicate_key,DIEGO.LIM.7739@EXAMPLE.COM; Elena Lim; 2026-01-13; USD 145.00; Lead
 7750,crm_sales_10k.csv:7750:column_count_mismatch,badrow7750@example.com; Short Row
-7760,duplicate_key,HANA.REYES.7759@EXAMPLE.COM; Ada Cruz; 2026-09-05; USD 165.00; Lead
-7780,duplicate_key,DIEGO.MENDOZA.7779@EXAMPLE.COM; Elena Mendoza; 2026-05-25; USD 185.00; Lead
+7759,duplicate_key,hana.reyes.7759@example.com; Hana Reyes; 2026-08-04; PHP 9512.00; Won
+7779,duplicate_key,diego.mendoza.7779@example.com; Diego Mendoza; 2026-04-24; PHP 10672.00; Won
 7800,crm_sales_10k.csv:7800:empty_row,; ; ; ; 
-7820,duplicate_key,DIEGO.REYES.7819@EXAMPLE.COM; Elena Reyes; 2026-09-09; USD 225.00; Lead
-7840,duplicate_key,HANA.BAUTISTA.7839@EXAMPLE.COM; Ada Mendoza; 2026-05-01; USD 245.00; Lead
+7819,duplicate_key,diego.reyes.7819@example.com; Diego Reyes; 2026-08-08; PHP 12992.00; Won
+7839,duplicate_key,hana.bautista.7839@example.com; Hana Bautista; 2026-04-28; PHP 14152.00; Won
 7860,duplicate_key,DIEGO.TORRES.7859@EXAMPLE.COM; Elena Torres; 2026-01-21; USD 265.00; Lead
-7880,duplicate_key,HANA.SANTOS.7879@EXAMPLE.COM; Ada Reyes; 2026-09-13; USD 285.00; Lead
-7900,duplicate_key,DIEGO.BAUTISTA.7899@EXAMPLE.COM; Elena Bautista; 2026-05-05; USD 305.00; Lead
+7879,duplicate_key,hana.santos.7879@example.com; Hana Santos; 2026-08-12; PHP 16472.00; Won
+7899,duplicate_key,diego.bautista.7899@example.com; Diego Bautista; 2026-04-04; PHP 17632.00; Won
 7920,duplicate_key,HANA.GARCIA.7919@EXAMPLE.COM; Ada Torres; 2026-01-25; USD 325.00; Lead
-7940,duplicate_key,DIEGO.SANTOS.7939@EXAMPLE.COM; Elena Santos; 2026-09-17; USD 345.00; Lead
-7960,duplicate_key,HANA.CRUZ.7959@EXAMPLE.COM; Ada Bautista; 2026-05-09; USD 365.00; Lead
+7939,duplicate_key,diego.santos.7939@example.com; Diego Santos; 2026-08-16; PHP 19952.00; Won
+7959,duplicate_key,hana.cruz.7959@example.com; Hana Cruz; 2026-04-08; PHP 21112.00; Won
 7980,duplicate_key,DIEGO.GARCIA.7979@EXAMPLE.COM; Elena Garcia; 2026-01-01; USD 385.00; Lead
 8000,crm_sales_10k.csv:8000:empty_row,; ; ; ; 
-8020,duplicate_key,DIEGO.CRUZ.8019@EXAMPLE.COM; Elena Cruz; 2026-05-13; USD 425.00; Lead
+8019,duplicate_key,diego.cruz.8019@example.com; Diego Cruz; 2026-04-12; PHP 24592.00; Won
 8040,duplicate_key,HANA.MENDOZA.8039@EXAMPLE.COM; Ada Garcia; 2026-01-05; USD 445.00; Lead
-8060,duplicate_key,DIEGO.LIM.8059@EXAMPLE.COM; Elena Lim; 2026-09-25; USD 465.00; Lead
-8080,duplicate_key,HANA.REYES.8079@EXAMPLE.COM; Ada Cruz; 2026-05-17; USD 485.00; Lead
+8059,duplicate_key,diego.lim.8059@example.com; Diego Lim; 2026-08-24; PHP 26912.00; Won
+8079,duplicate_key,hana.reyes.8079@example.com; Hana Reyes; 2026-04-16; PHP 28072.00; Won
 8100,invalid_currency:deal_value,DIEGO.MENDOZA.8099@EXAMPLE.COM; Elena Mendoza; 01/09/2026; PENDING; Lead
-8120,duplicate_key,HANA.TORRES.8119@EXAMPLE.COM; Ada Lim; 2026-09-01; USD 525.00; Lead
-8140,duplicate_key,DIEGO.REYES.8139@EXAMPLE.COM; Elena Reyes; 2026-05-21; USD 545.00; Lead
+8119,duplicate_key,hana.torres.8119@example.com; Hana Torres; 2026-08-28; PHP 30392.00; Won
+8139,duplicate_key,diego.reyes.8139@example.com; Diego Reyes; 2026-04-20; PHP 31552.00; Won
 8160,duplicate_key,HANA.BAUTISTA.8159@EXAMPLE.COM; Ada Mendoza; 2026-01-13; USD 565.00; Lead
-8180,duplicate_key,DIEGO.TORRES.8179@EXAMPLE.COM; Elena Torres; 2026-09-05; USD 585.00; Lead
+8179,duplicate_key,diego.torres.8179@example.com; Diego Torres; 2026-08-04; PHP 33872.00; Won
 8200,crm_sales_10k.csv:8200:empty_row,; ; ; ; 
 8220,duplicate_key,DIEGO.BAUTISTA.8219@EXAMPLE.COM; Elena Bautista; 2026-01-17; USD 625.00; Lead
-8240,duplicate_key,HANA.GARCIA.8239@EXAMPLE.COM; Ada Torres; 2026-09-09; USD 645.00; Lead
+8239,duplicate_key,hana.garcia.8239@example.com; Hana Garcia; 2026-08-08; PHP 37352.00; Won
 8250,crm_sales_10k.csv:8250:column_count_mismatch,badrow8250@example.com; Short Row
-8260,duplicate_key,DIEGO.SANTOS.8259@EXAMPLE.COM; Elena Santos; 2026-05-01; USD 665.00; Lead
+8259,duplicate_key,diego.santos.8259@example.com; Diego Santos; 2026-04-28; PHP 38512.00; Won
 8280,duplicate_key,HANA.CRUZ.8279@EXAMPLE.COM; Ada Bautista; 2026-01-21; USD 685.00; Lead
-8300,duplicate_key,DIEGO.GARCIA.8299@EXAMPLE.COM; Elena Garcia; 2026-09-13; USD 705.00; Lead
-8320,duplicate_key,HANA.LIM.8319@EXAMPLE.COM; Ada Santos; 2026-05-05; USD 725.00; Lead
+8299,duplicate_key,diego.garcia.8299@example.com; Diego Garcia; 2026-08-12; PHP 40832.00; Won
+8319,duplicate_key,hana.lim.8319@example.com; Hana Lim; 2026-04-04; PHP 41992.00; Won
 8340,duplicate_key,DIEGO.CRUZ.8339@EXAMPLE.COM; Elena Cruz; 2026-01-25; USD 745.00; Lead
-8360,duplicate_key,HANA.MENDOZA.8359@EXAMPLE.COM; Ada Garcia; 2026-09-17; USD 765.00; Lead
-8380,duplicate_key,DIEGO.LIM.8379@EXAMPLE.COM; Elena Lim; 2026-05-09; USD 785.00; Lead
+8359,duplicate_key,hana.mendoza.8359@example.com; Hana Mendoza; 2026-08-16; PHP 44312.00; Won
+8379,duplicate_key,diego.lim.8379@example.com; Diego Lim; 2026-04-08; PHP 45472.00; Won
 8400,crm_sales_10k.csv:8400:empty_row,; ; ; ; 
-8420,duplicate_key,DIEGO.MENDOZA.8419@EXAMPLE.COM; Elena Mendoza; 2026-09-21; USD 825.00; Lead
-8440,duplicate_key,HANA.TORRES.8439@EXAMPLE.COM; Ada Lim; 2026-05-13; USD 845.00; Lead
+8419,duplicate_key,diego.mendoza.8419@example.com; Diego Mendoza; 2026-08-20; PHP 47792.00; Won
+8439,duplicate_key,hana.torres.8439@example.com; Hana Torres; 2026-04-12; PHP 48952.00; Won
 8460,duplicate_key,DIEGO.REYES.8459@EXAMPLE.COM; Elena Reyes; 2026-01-05; USD 865.00; Lead
-8480,duplicate_key,HANA.BAUTISTA.8479@EXAMPLE.COM; Ada Mendoza; 2026-09-25; USD 885.00; Lead
+8479,duplicate_key,hana.bautista.8479@example.com; Hana Bautista; 2026-08-24; PHP 51272.00; Won
 8500,crm_sales_10k.csv:8500:column_count_mismatch,badrow8500@example.com; Short Row
 8520,duplicate_key,HANA.SANTOS.8519@EXAMPLE.COM; Ada Reyes; 2026-01-09; USD 925.00; Lead
-8540,duplicate_key,DIEGO.BAUTISTA.8539@EXAMPLE.COM; Elena Bautista; 2026-09-01; USD 945.00; Lead
-8560,duplicate_key,HANA.GARCIA.8559@EXAMPLE.COM; Ada Torres; 2026-05-21; USD 965.00; Lead
+8539,duplicate_key,diego.bautista.8539@example.com; Diego Bautista; 2026-08-28; PHP 54752.00; Won
+8559,duplicate_key,hana.garcia.8559@example.com; Hana Garcia; 2026-04-20; PHP 55912.00; Won
 8580,duplicate_key,DIEGO.SANTOS.8579@EXAMPLE.COM; Elena Santos; 2026-01-13; USD 985.00; Lead
 8600,crm_sales_10k.csv:8600:empty_row,; ; ; ; 
-8620,duplicate_key,DIEGO.GARCIA.8619@EXAMPLE.COM; Elena Garcia; 2026-05-25; USD 70.00; Lead
+8619,duplicate_key,diego.garcia.8619@example.com; Diego Garcia; 2026-04-24; PHP 4002.00; Won
 8640,duplicate_key,HANA.LIM.8639@EXAMPLE.COM; Ada Santos; 2026-01-17; USD 90.00; Lead
-8660,duplicate_key,DIEGO.CRUZ.8659@EXAMPLE.COM; Elena Cruz; 2026-09-09; USD 110.00; Lead
-8680,duplicate_key,HANA.MENDOZA.8679@EXAMPLE.COM; Ada Garcia; 2026-05-01; USD 130.00; Lead
+8659,duplicate_key,diego.cruz.8659@example.com; Diego Cruz; 2026-08-08; PHP 6322.00; Won
+8679,duplicate_key,hana.mendoza.8679@example.com; Hana Mendoza; 2026-04-28; PHP 7482.00; Won
 8700,duplicate_key,DIEGO.LIM.8699@EXAMPLE.COM; Elena Lim; 2026-01-21; USD 150.00; Lead
-8720,duplicate_key,HANA.REYES.8719@EXAMPLE.COM; Ada Cruz; 2026-09-13; USD 170.00; Lead
-8740,duplicate_key,DIEGO.MENDOZA.8739@EXAMPLE.COM; Elena Mendoza; 2026-05-05; USD 190.00; Lead
+8719,duplicate_key,hana.reyes.8719@example.com; Hana Reyes; 2026-08-12; PHP 9802.00; Won
+8739,duplicate_key,diego.mendoza.8739@example.com; Diego Mendoza; 2026-04-04; PHP 10962.00; Won
 8750,crm_sales_10k.csv:8750:column_count_mismatch,badrow8750@example.com; Short Row
 8760,duplicate_key,HANA.TORRES.8759@EXAMPLE.COM; Ada Lim; 2026-01-25; USD 210.00; Lead
-8780,duplicate_key,DIEGO.REYES.8779@EXAMPLE.COM; Elena Reyes; 2026-09-17; USD 230.00; Lead
+8779,duplicate_key,diego.reyes.8779@example.com; Diego Reyes; 2026-08-16; PHP 13282.00; Won
 8800,crm_sales_10k.csv:8800:empty_row,; ; ; ; 
 8820,duplicate_key,DIEGO.TORRES.8819@EXAMPLE.COM; Elena Torres; 2026-01-01; USD 270.00; Lead
-8840,duplicate_key,HANA.SANTOS.8839@EXAMPLE.COM; Ada Reyes; 2026-09-21; USD 290.00; Lead
-8860,duplicate_key,DIEGO.BAUTISTA.8859@EXAMPLE.COM; Elena Bautista; 2026-05-13; USD 310.00; Lead
+8839,duplicate_key,hana.santos.8839@example.com; Hana Santos; 2026-08-20; PHP 16762.00; Won
+8859,duplicate_key,diego.bautista.8859@example.com; Diego Bautista; 2026-04-12; PHP 17922.00; Won
 8880,duplicate_key,HANA.GARCIA.8879@EXAMPLE.COM; Ada Torres; 2026-01-05; USD 330.00; Lead
-8900,duplicate_key,DIEGO.SANTOS.8899@EXAMPLE.COM; Elena Santos; 2026-09-25; USD 350.00; Lead
-8920,duplicate_key,HANA.CRUZ.8919@EXAMPLE.COM; Ada Bautista; 2026-05-17; USD 370.00; Lead
+8899,duplicate_key,diego.santos.8899@example.com; Diego Santos; 2026-08-24; PHP 20242.00; Won
+8919,duplicate_key,hana.cruz.8919@example.com; Hana Cruz; 2026-04-16; PHP 21402.00; Won
 8940,duplicate_key,DIEGO.GARCIA.8939@EXAMPLE.COM; Elena Garcia; 2026-01-09; USD 390.00; Lead
-8960,duplicate_key,HANA.LIM.8959@EXAMPLE.COM; Ada Santos; 2026-09-01; USD 410.00; Lead
-8980,duplicate_key,DIEGO.CRUZ.8979@EXAMPLE.COM; Elena Cruz; 2026-05-21; USD 430.00; Lead
+8959,duplicate_key,hana.lim.8959@example.com; Hana Lim; 2026-08-28; PHP 23722.00; Won
+8979,duplicate_key,diego.cruz.8979@example.com; Diego Cruz; 2026-04-20; PHP 24882.00; Won
 9000,crm_sales_10k.csv:9000:empty_row,; ; ; ; 
-9020,duplicate_key,DIEGO.LIM.9019@EXAMPLE.COM; Elena Lim; 2026-09-05; USD 470.00; Lead
-9040,duplicate_key,HANA.REYES.9039@EXAMPLE.COM; Ada Cruz; 2026-05-25; USD 490.00; Lead
+9019,duplicate_key,diego.lim.9019@example.com; Diego Lim; 2026-08-04; PHP 27202.00; Won
+9039,duplicate_key,hana.reyes.9039@example.com; Hana Reyes; 2026-04-24; PHP 28362.00; Won
 9060,duplicate_key,DIEGO.MENDOZA.9059@EXAMPLE.COM; Elena Mendoza; 2026-01-17; USD 510.00; Lead
-9080,duplicate_key,HANA.TORRES.9079@EXAMPLE.COM; Ada Lim; 2026-09-09; USD 530.00; Lead
+9079,duplicate_key,hana.torres.9079@example.com; Hana Torres; 2026-08-08; PHP 30682.00; Won
 9100,invalid_currency:deal_value,DIEGO.REYES.9099@EXAMPLE.COM; Elena Reyes; 01-May-26; PENDING; Lead
 9120,duplicate_key,HANA.BAUTISTA.9119@EXAMPLE.COM; Ada Mendoza; 2026-01-21; USD 570.00; Lead
-9140,duplicate_key,DIEGO.TORRES.9139@EXAMPLE.COM; Elena Torres; 2026-09-13; USD 590.00; Lead
-9160,duplicate_key,HANA.SANTOS.9159@EXAMPLE.COM; Ada Reyes; 2026-05-05; USD 610.00; Lead
+9139,duplicate_key,diego.torres.9139@example.com; Diego Torres; 2026-08-12; PHP 34162.00; Won
+9159,duplicate_key,hana.santos.9159@example.com; Hana Santos; 2026-04-04; PHP 35322.00; Won
 9180,duplicate_key,DIEGO.BAUTISTA.9179@EXAMPLE.COM; Elena Bautista; 2026-01-25; USD 630.00; Lead
 9200,crm_sales_10k.csv:9200:empty_row,; ; ; ; 
-9220,duplicate_key,DIEGO.SANTOS.9219@EXAMPLE.COM; Elena Santos; 2026-05-09; USD 670.00; Lead
+9219,duplicate_key,diego.santos.9219@example.com; Diego Santos; 2026-04-08; PHP 38802.00; Won
 9240,duplicate_key,HANA.CRUZ.9239@EXAMPLE.COM; Ada Bautista; 2026-01-01; USD 690.00; Lead
 9250,crm_sales_10k.csv:9250:column_count_mismatch,badrow9250@example.com; Short Row
-9260,duplicate_key,DIEGO.GARCIA.9259@EXAMPLE.COM; Elena Garcia; 2026-09-21; USD 710.00; Lead
-9280,duplicate_key,HANA.LIM.9279@EXAMPLE.COM; Ada Santos; 2026-05-13; USD 730.00; Lead
+9259,duplicate_key,diego.garcia.9259@example.com; Diego Garcia; 2026-08-20; PHP 41122.00; Won
+9279,duplicate_key,hana.lim.9279@example.com; Hana Lim; 2026-04-12; PHP 42282.00; Won
 9300,duplicate_key,DIEGO.CRUZ.9299@EXAMPLE.COM; Elena Cruz; 2026-01-05; USD 750.00; Lead
-9320,duplicate_key,HANA.MENDOZA.9319@EXAMPLE.COM; Ada Garcia; 2026-09-25; USD 770.00; Lead
-9340,duplicate_key,DIEGO.LIM.9339@EXAMPLE.COM; Elena Lim; 2026-05-17; USD 790.00; Lead
+9319,duplicate_key,hana.mendoza.9319@example.com; Hana Mendoza; 2026-08-24; PHP 44602.00; Won
+9339,duplicate_key,diego.lim.9339@example.com; Diego Lim; 2026-04-16; PHP 45762.00; Won
 9360,duplicate_key,HANA.REYES.9359@EXAMPLE.COM; Ada Cruz; 2026-01-09; USD 810.00; Lead
-9380,duplicate_key,DIEGO.MENDOZA.9379@EXAMPLE.COM; Elena Mendoza; 2026-09-01; USD 830.00; Lead
+9379,duplicate_key,diego.mendoza.9379@example.com; Diego Mendoza; 2026-08-28; PHP 48082.00; Won
 9400,crm_sales_10k.csv:9400:empty_row,; ; ; ; 
 9420,duplicate_key,DIEGO.REYES.9419@EXAMPLE.COM; Elena Reyes; 2026-01-13; USD 870.00; Lead
-9440,duplicate_key,HANA.BAUTISTA.9439@EXAMPLE.COM; Ada Mendoza; 2026-09-05; USD 890.00; Lead
-9460,duplicate_key,DIEGO.TORRES.9459@EXAMPLE.COM; Elena Torres; 2026-05-25; USD 910.00; Lead
+9439,duplicate_key,hana.bautista.9439@example.com; Hana Bautista; 2026-08-04; PHP 51562.00; Won
+9459,duplicate_key,diego.torres.9459@example.com; Diego Torres; 2026-04-24; PHP 52722.00; Won
 9480,duplicate_key,HANA.SANTOS.9479@EXAMPLE.COM; Ada Reyes; 2026-01-17; USD 930.00; Lead
 9500,crm_sales_10k.csv:9500:column_count_mismatch,badrow9500@example.com; Short Row
-9520,duplicate_key,HANA.GARCIA.9519@EXAMPLE.COM; Ada Torres; 2026-05-01; USD 970.00; Lead
+9519,duplicate_key,hana.garcia.9519@example.com; Hana Garcia; 2026-04-28; PHP 56202.00; Won
 9540,duplicate_key,DIEGO.SANTOS.9539@EXAMPLE.COM; Elena Santos; 2026-01-21; USD 990.00; Lead
-9560,duplicate_key,HANA.CRUZ.9559@EXAMPLE.COM; Ada Bautista; 2026-09-13; USD 55.00; Lead
-9580,duplicate_key,DIEGO.GARCIA.9579@EXAMPLE.COM; Elena Garcia; 2026-05-05; USD 75.00; Lead
+9559,duplicate_key,hana.cruz.9559@example.com; Hana Cruz; 2026-08-12; PHP 3132.00; Won
+9579,duplicate_key,diego.garcia.9579@example.com; Diego Garcia; 2026-04-04; PHP 4292.00; Won
 9600,crm_sales_10k.csv:9600:empty_row,; ; ; ; 
-9620,duplicate_key,DIEGO.CRUZ.9619@EXAMPLE.COM; Elena Cruz; 2026-09-17; USD 115.00; Lead
-9640,duplicate_key,HANA.MENDOZA.9639@EXAMPLE.COM; Ada Garcia; 2026-05-09; USD 135.00; Lead
+9619,duplicate_key,diego.cruz.9619@example.com; Diego Cruz; 2026-08-16; PHP 6612.00; Won
+9639,duplicate_key,hana.mendoza.9639@example.com; Hana Mendoza; 2026-04-08; PHP 7772.00; Won
 9660,duplicate_key,DIEGO.LIM.9659@EXAMPLE.COM; Elena Lim; 2026-01-01; USD 155.00; Lead
-9680,duplicate_key,HANA.REYES.9679@EXAMPLE.COM; Ada Cruz; 2026-09-21; USD 175.00; Lead
-9700,duplicate_key,DIEGO.MENDOZA.9699@EXAMPLE.COM; Elena Mendoza; 2026-05-13; USD 195.00; Lead
+9679,duplicate_key,hana.reyes.9679@example.com; Hana Reyes; 2026-08-20; PHP 10092.00; Won
+9699,duplicate_key,diego.mendoza.9699@example.com; Diego Mendoza; 2026-04-12; PHP 11252.00; Won
 9720,duplicate_key,HANA.TORRES.9719@EXAMPLE.COM; Ada Lim; 2026-01-05; USD 215.00; Lead
-9740,duplicate_key,DIEGO.REYES.9739@EXAMPLE.COM; Elena Reyes; 2026-09-25; USD 235.00; Lead
+9739,duplicate_key,diego.reyes.9739@example.com; Diego Reyes; 2026-08-24; PHP 13572.00; Won
 9750,crm_sales_10k.csv:9750:column_count_mismatch,badrow9750@example.com; Short Row
-9760,duplicate_key,HANA.BAUTISTA.9759@EXAMPLE.COM; Ada Mendoza; 2026-05-17; USD 255.00; Lead
+9759,duplicate_key,hana.bautista.9759@example.com; Hana Bautista; 2026-04-16; PHP 14732.00; Won
 9780,duplicate_key,DIEGO.TORRES.9779@EXAMPLE.COM; Elena Torres; 2026-01-09; USD 275.00; Lead
 9800,crm_sales_10k.csv:9800:empty_row,; ; ; ; 
-9820,duplicate_key,DIEGO.BAUTISTA.9819@EXAMPLE.COM; Elena Bautista; 2026-05-21; USD 315.00; Lead
+9819,duplicate_key,diego.bautista.9819@example.com; Diego Bautista; 2026-04-20; PHP 18212.00; Won
 9840,duplicate_key,HANA.GARCIA.9839@EXAMPLE.COM; Ada Torres; 2026-01-13; USD 335.00; Lead
-9860,duplicate_key,DIEGO.SANTOS.9859@EXAMPLE.COM; Elena Santos; 2026-09-05; USD 355.00; Lead
-9880,duplicate_key,HANA.CRUZ.9879@EXAMPLE.COM; Ada Bautista; 2026-05-25; USD 375.00; Lead
+9859,duplicate_key,diego.santos.9859@example.com; Diego Santos; 2026-08-04; PHP 20532.00; Won
+9879,duplicate_key,hana.cruz.9879@example.com; Hana Cruz; 2026-04-24; PHP 21692.00; Won
 9900,duplicate_key,DIEGO.GARCIA.9899@EXAMPLE.COM; Elena Garcia; 2026-01-17; USD 395.00; Lead
-9920,duplicate_key,HANA.LIM.9919@EXAMPLE.COM; Ada Santos; 2026-09-09; USD 415.00; Lead
-9940,duplicate_key,DIEGO.CRUZ.9939@EXAMPLE.COM; Elena Cruz; 2026-05-01; USD 435.00; Lead
+9919,duplicate_key,hana.lim.9919@example.com; Hana Lim; 2026-08-08; PHP 24012.00; Won
+9939,duplicate_key,diego.cruz.9939@example.com; Diego Cruz; 2026-04-28; PHP 25172.00; Won
 9960,duplicate_key,HANA.MENDOZA.9959@EXAMPLE.COM; Ada Garcia; 2026-01-21; USD 455.00; Lead
-9980,duplicate_key,DIEGO.LIM.9979@EXAMPLE.COM; Elena Lim; 2026-09-13; USD 475.00; Lead
+9979,duplicate_key,diego.lim.9979@example.com; Diego Lim; 2026-08-12; PHP 27492.00; Won
 10000,crm_sales_10k.csv:10000:empty_row,; ; ; ; 

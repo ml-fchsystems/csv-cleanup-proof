@@ -1,0 +1,8 @@
+sku,product_name,updated,unit_price,warehouse
+SKU-1001,"Canvas Tote, Large",2026-03-15,USD 1250.00,
+SKU-1003,"'=HYPERLINK(""http://example.invalid"")",2026-03-17,USD 42.00,
+SKU-2001,José Pour-Over Dripper,2026-03-16,PHP 63900.00,
+SKU-2002,Matcha Whisk Set,2026-03-17,PHP 1450.50,
+SKU-3001,Thermal Flask 750ml,2026-03-18,PHP 890.00,MNL-01
+SKU-3002,Travel Grinder,2026-03-19,USD 65.00,CEB-02
+SKU-1002,Ceramic Mug (XLSX Dup),2026-03-19,USD 19.00,MNL-01

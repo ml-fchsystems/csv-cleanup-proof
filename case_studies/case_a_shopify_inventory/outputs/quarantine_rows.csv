@@ -1,7 +1,7 @@
 row_number,reason,raw_cells
+2,duplicate_key,"SKU-1002; Ceramic Mug, Matte; 2026-03-16; USD 18.50; "
 4,invalid_date:updated,SKU-1004; Broken Date Item; 99/99/2026; $15.00; 
 5,invalid_currency:unit_price,SKU-1005; Ambiguous Price Item; 03/18/2026; TBD; 
 6,supplier_a_utf8.csv:6:empty_row,; ; ; 
 7,duplicate_key,SKU-1001; Café Tote (Dup); 2026-03-15; PHP 63900.00; 
 10,supplier_b_cp1252.csv:4:column_count_mismatch,SKU-2003; Missing Columns Row
-13,duplicate_key,SKU-1002; Ceramic Mug (XLSX Dup); 2026-03-19; USD 19.00; MNL-01

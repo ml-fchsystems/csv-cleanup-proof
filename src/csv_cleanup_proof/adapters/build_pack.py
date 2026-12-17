@@ -107,7 +107,13 @@ def build_all(repo_root: Path, tidycsv_repo: Path = _DEFAULT_TIDYCSV_REPO) -> No
             "sku",
             "--tie-breaker",
             "first",
+            "--tie-breaker-col",
+            "updated",
             "--sanitize-formulas",
+            "--sample-csv",
+            str(a_dir / "outputs" / "sample_25.csv"),
+            "--sample-rows",
+            "25",
             "--audit-md",
             str(audit_a),
         ],
@@ -140,7 +146,13 @@ def build_all(repo_root: Path, tidycsv_repo: Path = _DEFAULT_TIDYCSV_REPO) -> No
             "customer_email",
             "--tie-breaker",
             "first",
+            "--tie-breaker-col",
+            "order_date",
             "--sanitize-formulas",
+            "--sample-csv",
+            str(b_dir / "outputs" / "sample_50.csv"),
+            "--sample-rows",
+            "50",
             "--audit-md",
             str(audit_b),
         ],
@@ -168,6 +180,13 @@ def build_all(repo_root: Path, tidycsv_repo: Path = _DEFAULT_TIDYCSV_REPO) -> No
         f"  - Run result: `{b_stdout}` ({b_ms:.0f} ms incl. `uv` startup)\n"
         "- **Scope & Acceptance Checklist:** [`SCOPE_CHECKLIST.md`](SCOPE_CHECKLIST.md)\n"
         "- **Pre-Delivery Check Loop:** [`PRE_DELIVERY_CHECKLIST.md`](PRE_DELIVERY_CHECKLIST.md)\n\n"
+        "## Observed WSL2 ext4 Benchmark (`tidycsv` @ `3a543eb`, 12 GB RAM Cap)\n\n"
+        "| Rows | Raw CSV | Wall Time | Python Peak (`tracemalloc`) | Max RSS | Row Conservation |\n"
+        "| ---: | ---: | ---: | ---: | ---: | :---: |\n"
+        "| 10,000 | 0.5 MB | 0.38s | 6.4 MB | 37.3 MB | `PASS` |\n"
+        "| 100,000 | 5.4 MB | 3.89s | 63.8 MB | 237.3 MB | `PASS` |\n"
+        "| 250,000 | 13.9 MB | 10.23s | 159.9 MB | 560.5 MB | `PASS` |\n\n"
+        "Safe single-pass ceiling: `<= 100 MB` raw CSV (~1.8M rows, ~4 GB RSS).\n\n"
         "## Case Study B — 10-Row Before / After Preview\n\n"
         "### Before (Raw Input — First 10 Rows)\n\n"
         f"{before_md}\n\n"

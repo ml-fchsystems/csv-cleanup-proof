@@ -1,0 +1,7 @@
+SKU,Product Name,Updated,Unit Price
+SKU-1001,"Canvas Tote, Large",03/15/2026,"$1,250.00"
+SKU-1002,"Ceramic Mug, Matte",03/16/2026,$18.50
+SKU-1003,"=HYPERLINK(""http://example.invalid"")",03/17/2026,$42.00
+SKU-1004,Broken Date Item,99/99/2026,$15.00
+SKU-1005,Ambiguous Price Item,03/18/2026,TBD
+,,,

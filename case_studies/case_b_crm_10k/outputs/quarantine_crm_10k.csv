@@ -1,0 +1,91 @@
+row_number,reason,raw_cells
+100,invalid_currency:deal_value,ELENA.MENDOZA.99@EXAMPLE.COM; Elena Mendoza; 17-May-26; PENDING; Lead
+200,crm_sales_10k.csv:200:empty_row,; ; ; ; 
+250,crm_sales_10k.csv:250:column_count_mismatch,badrow250@example.com; Short Row
+400,crm_sales_10k.csv:400:empty_row,; ; ; ; 
+500,crm_sales_10k.csv:500:column_count_mismatch,badrow500@example.com; Short Row
+600,crm_sales_10k.csv:600:empty_row,; ; ; ; 
+750,crm_sales_10k.csv:750:column_count_mismatch,badrow750@example.com; Short Row
+800,crm_sales_10k.csv:800:empty_row,; ; ; ; 
+1000,crm_sales_10k.csv:1000:empty_row,; ; ; ; 
+1100,invalid_currency:deal_value,ELENA.REYES.1099@EXAMPLE.COM; Elena Reyes; 2026-09-09; PENDING; Lead
+1200,crm_sales_10k.csv:1200:empty_row,; ; ; ; 
+1250,crm_sales_10k.csv:1250:column_count_mismatch,badrow1250@example.com; Short Row
+1400,crm_sales_10k.csv:1400:empty_row,; ; ; ; 
+1500,crm_sales_10k.csv:1500:column_count_mismatch,badrow1500@example.com; Short Row
+1600,crm_sales_10k.csv:1600:empty_row,; ; ; ; 
+1750,crm_sales_10k.csv:1750:column_count_mismatch,badrow1750@example.com; Short Row
+1800,crm_sales_10k.csv:1800:empty_row,; ; ; ; 
+2000,crm_sales_10k.csv:2000:empty_row,; ; ; ; 
+2100,invalid_currency:deal_value,ELENA.TORRES.2099@EXAMPLE.COM; Elena Torres; 01/01/2026; PENDING; Lead
+2200,crm_sales_10k.csv:2200:empty_row,; ; ; ; 
+2250,crm_sales_10k.csv:2250:column_count_mismatch,badrow2250@example.com; Short Row
+2400,crm_sales_10k.csv:2400:empty_row,; ; ; ; 
+2500,crm_sales_10k.csv:2500:column_count_mismatch,badrow2500@example.com; Short Row
+2600,crm_sales_10k.csv:2600:empty_row,; ; ; ; 
+2750,crm_sales_10k.csv:2750:column_count_mismatch,badrow2750@example.com; Short Row
+2800,crm_sales_10k.csv:2800:empty_row,; ; ; ; 
+3000,crm_sales_10k.csv:3000:empty_row,; ; ; ; 
+3100,invalid_currency:deal_value,ELENA.BAUTISTA.3099@EXAMPLE.COM; Elena Bautista; 21-May-26; PENDING; Lead
+3200,crm_sales_10k.csv:3200:empty_row,; ; ; ; 
+3250,crm_sales_10k.csv:3250:column_count_mismatch,badrow3250@example.com; Short Row
+3400,crm_sales_10k.csv:3400:empty_row,; ; ; ; 
+3500,crm_sales_10k.csv:3500:column_count_mismatch,badrow3500@example.com; Short Row
+3600,crm_sales_10k.csv:3600:empty_row,; ; ; ; 
+3750,crm_sales_10k.csv:3750:column_count_mismatch,badrow3750@example.com; Short Row
+3800,crm_sales_10k.csv:3800:empty_row,; ; ; ; 
+4000,crm_sales_10k.csv:4000:empty_row,; ; ; ; 
+4100,invalid_currency:deal_value,ELENA.SANTOS.4099@EXAMPLE.COM; Elena Santos; 2026-09-13; PENDING; Lead
+4200,crm_sales_10k.csv:4200:empty_row,; ; ; ; 
+4250,crm_sales_10k.csv:4250:column_count_mismatch,badrow4250@example.com; Short Row
+4400,crm_sales_10k.csv:4400:empty_row,; ; ; ; 
+4500,crm_sales_10k.csv:4500:column_count_mismatch,badrow4500@example.com; Short Row
+4600,crm_sales_10k.csv:4600:empty_row,; ; ; ; 
+4750,crm_sales_10k.csv:4750:column_count_mismatch,badrow4750@example.com; Short Row
+4800,crm_sales_10k.csv:4800:empty_row,; ; ; ; 
+5000,crm_sales_10k.csv:5000:empty_row,; ; ; ; 
+5100,invalid_currency:deal_value,ELENA.GARCIA.5099@EXAMPLE.COM; Elena Garcia; 01/05/2026; PENDING; Lead
+5200,crm_sales_10k.csv:5200:empty_row,; ; ; ; 
+5250,crm_sales_10k.csv:5250:column_count_mismatch,badrow5250@example.com; Short Row
+5400,crm_sales_10k.csv:5400:empty_row,; ; ; ; 
+5500,crm_sales_10k.csv:5500:column_count_mismatch,badrow5500@example.com; Short Row
+5600,crm_sales_10k.csv:5600:empty_row,; ; ; ; 
+5750,crm_sales_10k.csv:5750:column_count_mismatch,badrow5750@example.com; Short Row
+5800,crm_sales_10k.csv:5800:empty_row,; ; ; ; 
+6000,crm_sales_10k.csv:6000:empty_row,; ; ; ; 
+6100,invalid_currency:deal_value,ELENA.CRUZ.6099@EXAMPLE.COM; Elena Cruz; 25-May-26; PENDING; Lead
+6200,crm_sales_10k.csv:6200:empty_row,; ; ; ; 
+6250,crm_sales_10k.csv:6250:column_count_mismatch,badrow6250@example.com; Short Row
+6400,crm_sales_10k.csv:6400:empty_row,; ; ; ; 
+6500,crm_sales_10k.csv:6500:column_count_mismatch,badrow6500@example.com; Short Row
+6600,crm_sales_10k.csv:6600:empty_row,; ; ; ; 
+6750,crm_sales_10k.csv:6750:column_count_mismatch,badrow6750@example.com; Short Row
+6800,crm_sales_10k.csv:6800:empty_row,; ; ; ; 
+7000,crm_sales_10k.csv:7000:empty_row,; ; ; ; 
+7100,invalid_currency:deal_value,ELENA.LIM.7099@EXAMPLE.COM; Elena Lim; 2026-09-17; PENDING; Lead
+7200,crm_sales_10k.csv:7200:empty_row,; ; ; ; 
+7250,crm_sales_10k.csv:7250:column_count_mismatch,badrow7250@example.com; Short Row
+7400,crm_sales_10k.csv:7400:empty_row,; ; ; ; 
+7500,crm_sales_10k.csv:7500:column_count_mismatch,badrow7500@example.com; Short Row
+7600,crm_sales_10k.csv:7600:empty_row,; ; ; ; 
+7750,crm_sales_10k.csv:7750:column_count_mismatch,badrow7750@example.com; Short Row
+7800,crm_sales_10k.csv:7800:empty_row,; ; ; ; 
+8000,crm_sales_10k.csv:8000:empty_row,; ; ; ; 
+8100,invalid_currency:deal_value,ELENA.MENDOZA.8099@EXAMPLE.COM; Elena Mendoza; 01/09/2026; PENDING; Lead
+8200,crm_sales_10k.csv:8200:empty_row,; ; ; ; 
+8250,crm_sales_10k.csv:8250:column_count_mismatch,badrow8250@example.com; Short Row
+8400,crm_sales_10k.csv:8400:empty_row,; ; ; ; 
+8500,crm_sales_10k.csv:8500:column_count_mismatch,badrow8500@example.com; Short Row
+8600,crm_sales_10k.csv:8600:empty_row,; ; ; ; 
+8750,crm_sales_10k.csv:8750:column_count_mismatch,badrow8750@example.com; Short Row
+8800,crm_sales_10k.csv:8800:empty_row,; ; ; ; 
+9000,crm_sales_10k.csv:9000:empty_row,; ; ; ; 
+9100,invalid_currency:deal_value,ELENA.REYES.9099@EXAMPLE.COM; Elena Reyes; 01-May-26; PENDING; Lead
+9200,crm_sales_10k.csv:9200:empty_row,; ; ; ; 
+9250,crm_sales_10k.csv:9250:column_count_mismatch,badrow9250@example.com; Short Row
+9400,crm_sales_10k.csv:9400:empty_row,; ; ; ; 
+9500,crm_sales_10k.csv:9500:column_count_mismatch,badrow9500@example.com; Short Row
+9600,crm_sales_10k.csv:9600:empty_row,; ; ; ; 
+9750,crm_sales_10k.csv:9750:column_count_mismatch,badrow9750@example.com; Short Row
+9800,crm_sales_10k.csv:9800:empty_row,; ; ; ; 
+10000,crm_sales_10k.csv:10000:empty_row,; ; ; ; 

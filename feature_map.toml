@@ -1,0 +1,13 @@
+schema_version = "3.0"
+
+[policy]
+core_package = "csv_cleanup_proof.core"
+adapters_package = "csv_cleanup_proof.adapters"
+
+[[features]]
+feature_id = "generators"
+entry_module = "csv_cleanup_proof.core.generators"
+state_owner = "synthetic_case_studies"
+allowed_adapters = [
+    "csv_cleanup_proof.adapters.build_pack",
+]

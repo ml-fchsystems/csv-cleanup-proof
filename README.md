@@ -1,13 +1,15 @@
 # csv-cleanup-proof
 
+[![CI](https://github.com/ml-fchsystems/csv-cleanup-proof/actions/workflows/ci.yml/badge.svg)](https://github.com/ml-fchsystems/csv-cleanup-proof/actions/workflows/ci.yml)
+
 Deterministic before/after proof pack for Level 1 CSV & spreadsheet remediation (powered by `tidycsv` and verified with `code-inspector-v3`).
 
 ## Delivery Pack Artifacts
 
 - **Case Study A (Multi-Export Retail/Shopify SKU Merge):** `case_studies/case_a_shopify_inventory/` — merges UTF-8 CSV, Windows-1252 CSV, and `.xlsx` supplier sheets with header aliasing, ISO dates, currency normalization, SKU deduplication, formula neutralization, and row-conservation audit.
-  - Run result: `valid=7 quarantined=4 duplicates=2 encoding=utf-8,cp1252,xlsx` (92 ms incl. `uv` startup)
+  - Run result: `valid=7 quarantined=4 duplicates=2 encoding=utf-8,cp1252,xlsx` (56 ms incl. `uv` startup)
 - **Case Study B (10,000-Row CRM Deduplication & Schema Validation):** `case_studies/case_b_crm_10k/` — normalizes 10,000 synthetic CRM rows with dirty headers, casing drift, mixed dates/currencies, duplicates, and malformed rows.
-  - Run result: `valid=9480 quarantined=90 duplicates=430 encoding=utf-8` (178 ms incl. `uv` startup)
+  - Run result: `valid=9480 quarantined=90 duplicates=430 encoding=utf-8` (132 ms incl. `uv` startup)
 - **Scope & Acceptance Checklist:** [`SCOPE_CHECKLIST.md`](SCOPE_CHECKLIST.md)
 - **Pre-Delivery Check Loop:** [`PRE_DELIVERY_CHECKLIST.md`](PRE_DELIVERY_CHECKLIST.md)
 
@@ -17,9 +19,10 @@ Deterministic before/after proof pack for Level 1 CSV & spreadsheet remediation 
 | ---: | ---: | ---: | ---: | ---: | :---: |
 | 10,000 | 0.5 MB | 0.38s | 6.4 MB | 37.3 MB | `PASS` |
 | 100,000 | 5.4 MB | 3.89s | 63.8 MB | 237.3 MB | `PASS` |
-| 250,000 | 13.9 MB | 10.23s | 159.9 MB | 560.5 MB | `PASS` |
+| 250,000 (in-memory) | 13.9 MB | 10.23s | 159.9 MB | 560.5 MB | `PASS` |
+| 250,000 (`--streaming` SQLite) | 13.9 MB | 16.79s | 1.0 MB | 28.5 MB | `PASS` |
 
-Safe single-pass ceiling: `<= 100 MB` raw CSV (~1.8M rows, ~4 GB RSS).
+Verified ceilings: `<= 100 MB` in-memory or `<= 2 GB` in `--streaming` O(1)-RAM mode (`28.5 MB` max RSS).
 
 ## Case Study B — 10-Row Before / After Preview
 

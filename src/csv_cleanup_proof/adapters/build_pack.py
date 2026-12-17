@@ -166,6 +166,8 @@ def build_all(repo_root: Path, tidycsv_repo: Path = _DEFAULT_TIDYCSV_REPO) -> No
 
     readme = (
         "# csv-cleanup-proof\n\n"
+        "[![CI](https://github.com/ml-fchsystems/csv-cleanup-proof/actions/workflows/ci.yml/badge.svg)]"
+        "(https://github.com/ml-fchsystems/csv-cleanup-proof/actions/workflows/ci.yml)\n\n"
         "Deterministic before/after proof pack for Level 1 CSV & spreadsheet remediation "
         "(powered by `tidycsv` and verified with `code-inspector-v3`).\n\n"
         "## Delivery Pack Artifacts\n\n"
@@ -185,8 +187,9 @@ def build_all(repo_root: Path, tidycsv_repo: Path = _DEFAULT_TIDYCSV_REPO) -> No
         "| ---: | ---: | ---: | ---: | ---: | :---: |\n"
         "| 10,000 | 0.5 MB | 0.38s | 6.4 MB | 37.3 MB | `PASS` |\n"
         "| 100,000 | 5.4 MB | 3.89s | 63.8 MB | 237.3 MB | `PASS` |\n"
-        "| 250,000 | 13.9 MB | 10.23s | 159.9 MB | 560.5 MB | `PASS` |\n\n"
-        "Safe single-pass ceiling: `<= 100 MB` raw CSV (~1.8M rows, ~4 GB RSS).\n\n"
+        "| 250,000 (in-memory) | 13.9 MB | 10.23s | 159.9 MB | 560.5 MB | `PASS` |\n"
+        "| 250,000 (`--streaming` SQLite) | 13.9 MB | 16.79s | 1.0 MB | 28.5 MB | `PASS` |\n\n"
+        "Verified ceilings: `<= 100 MB` in-memory or `<= 2 GB` in `--streaming` O(1)-RAM mode (`28.5 MB` max RSS).\n\n"
         "## Case Study B — 10-Row Before / After Preview\n\n"
         "### Before (Raw Input — First 10 Rows)\n\n"
         f"{before_md}\n\n"

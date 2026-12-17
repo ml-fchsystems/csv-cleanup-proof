@@ -40,3 +40,10 @@ def test_write_minimal_xlsx_creates_valid_sheet_archive(tmp_path: Path) -> None:
         assert "xl/worksheets/sheet1.xml" in zf.namelist()
         xml = zf.read("xl/worksheets/sheet1.xml").decode("utf-8")
         assert "₱100" in xml
+
+
+def test_case_study_b_contains_case_drifted_duplicate_emails() -> None:
+    _, rows = build_case_study_b_crm_rows(10_000)
+    emails = [r[0].strip().casefold() for r in rows if len(r) == 5 and r[0].strip()]
+    dup_count = len(emails) - len(set(emails))
+    assert dup_count >= 400

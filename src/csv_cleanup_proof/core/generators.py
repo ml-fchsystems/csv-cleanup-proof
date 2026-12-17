@@ -100,7 +100,10 @@ def build_case_study_b_crm_rows(
         stage = _STAGES[idx % len(_STAGES)]
 
         if idx % 20 == 0:
-            email = f"  {first.upper()}.{last.upper()}.{idx - 1}@EXAMPLE.COM  "
+            dup_idx = idx - 1
+            dup_first = _FIRST_NAMES[dup_idx % len(_FIRST_NAMES)]
+            dup_last = _LAST_NAMES[(dup_idx // len(_FIRST_NAMES)) % len(_LAST_NAMES)]
+            email = f"  {dup_first.upper()}.{dup_last.upper()}.{dup_idx}@EXAMPLE.COM  "
         else:
             email = f"  {first.lower()}.{last.lower()}.{idx}@example.com  "
 

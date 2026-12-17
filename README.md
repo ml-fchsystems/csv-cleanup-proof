@@ -5,9 +5,9 @@ Deterministic before/after proof pack for Level 1 CSV & spreadsheet remediation 
 ## Delivery Pack Artifacts
 
 - **Case Study A (Multi-Export Retail/Shopify SKU Merge):** `case_studies/case_a_shopify_inventory/` — merges UTF-8 CSV, Windows-1252 CSV, and `.xlsx` supplier sheets with header aliasing, ISO dates, currency normalization, SKU deduplication, formula neutralization, and row-conservation audit.
-  - Run result: `valid=7 quarantined=4 duplicates=2 encoding=utf-8,cp1252,xlsx` (116 ms incl. `uv` startup)
+  - Run result: `valid=7 quarantined=4 duplicates=2 encoding=utf-8,cp1252,xlsx` (101 ms incl. `uv` startup)
 - **Case Study B (10,000-Row CRM Deduplication & Schema Validation):** `case_studies/case_b_crm_10k/` — normalizes 10,000 synthetic CRM rows with dirty headers, casing drift, mixed dates/currencies, duplicates, and malformed rows.
-  - Run result: `valid=9910 quarantined=90 duplicates=0 encoding=utf-8` (183 ms incl. `uv` startup)
+  - Run result: `valid=9480 quarantined=90 duplicates=430 encoding=utf-8` (137 ms incl. `uv` startup)
 - **Scope & Acceptance Checklist:** [`SCOPE_CHECKLIST.md`](SCOPE_CHECKLIST.md)
 - **Pre-Delivery Check Loop:** [`PRE_DELIVERY_CHECKLIST.md`](PRE_DELIVERY_CHECKLIST.md)
 
